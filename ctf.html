@@ -94,44 +94,50 @@
   <div class="wrap">
     <h2>Challenges que j'ai conçus</h2>
     <div class="panel">
-      <p>Pour l'édition 2026 de « Une nuit pour hacker », j'ai conçu 7 challenges couvrant toutes les catégories, de l'intro au niveau difficile. Les solutions ne sont pas publiées pour préserver les épreuves.</p>
+      <p>Pour l'édition 2026 de « Une nuit pour hacker », j'ai conçu 8 challenges couvrant toutes les catégories, du niveau facile au difficile. Sept d'entre eux sont rejouables en ligne : fichiers à télécharger, services vulnérables simulés directement dans le navigateur et validation des flags. Les solutions ne sont pas publiées.</p>
+      <a class="btn primary" href="challenges.html">Entrer dans l'arène</a>
     </div>
     <div class="chal-grid">
-      <div class="chal-card">
-        <div class="chal-head"><span class="cat">SQLi</span><span class="diff">Intro</span></div>
+      <a class="chal-card link" href="chal-php-bienvenu.html">
+        <div class="chal-head"><span class="cat">SQLi</span><span class="diff">Facile</span></div>
         <h4>PHP n&#x27;est pas le bienvenu</h4>
-        <p>Un formulaire d&#x27;upload qui cache une injection SQL : trouver la bonne extension pour révéler le contenu, puis exploiter l&#x27;injection.</p>
-      </div>
-      <div class="chal-card">
+        <p>Un centre de téléversement qui refuse les fichiers PHP… mais pas tout le reste.</p>
+      </a>
+      <a class="chal-card link" href="chal-connexion-perdue.html">
         <div class="chal-head"><span class="cat">Misc</span><span class="diff">Facile</span></div>
         <h4>Connexion perdue…</h4>
-        <p>Sur le thème de Marconi : analyse d&#x27;une capture réseau (PCAP) pour retrouver, parmi le bruit, les trames WiFi qui portent le message.</p>
-      </div>
-      <div class="chal-card">
+        <p>Une capture réseau sur le thème de Marconi, où le message se perd dans le bruit.</p>
+      </a>
+      <a class="chal-card link" href="chal-meitner.html">
         <div class="chal-head"><span class="cat">Crypto</span><span class="diff">Moyen</span></div>
         <h4>Le secret nucléaire de Meitner</h4>
-        <p>Chiffrement XOR à clé répétée : découverte de l&#x27;attaque à clair connu pour récupérer la clé et déchiffrer un second message.</p>
-      </div>
-      <div class="chal-card">
+        <p>Deux messages chiffrés et une note anodine laissés par Lise Meitner.</p>
+      </a>
+      <a class="chal-card link" href="chal-back-to-the-pwnture.html">
         <div class="chal-head"><span class="cat">Reverse</span><span class="diff">Moyen</span></div>
         <h4>Back to the Pwn-ture</h4>
-        <p>Rétro-ingénierie d&#x27;un binaire pensé pour résister au brute force : comprendre les calculs internes afin de fournir les bonnes entrées.</p>
-      </div>
-      <div class="chal-card">
+        <p>Un binaire à comprendre pour aider Doc Brown à voyager dans le temps.</p>
+      </a>
+      <a class="chal-card link" href="chal-labo.html">
         <div class="chal-head"><span class="cat">Web</span><span class="diff">Moyen</span></div>
         <h4>Fichiers sensibles du labo</h4>
-        <p>Exploitation d&#x27;une faille IDOR : une référence directe à un objet, sans contrôle d&#x27;autorisation, donne accès aux données d&#x27;autres utilisateurs (base de 400 profils). Dockerisé.</p>
-      </div>
-      <div class="chal-card">
+        <p>Le portail interne d&#x27;un laboratoire, dockerisé avec Flask et MariaDB.</p>
+      </a>
+      <a class="chal-card link" href="chal-on-cessa-de-compter.html">
         <div class="chal-head"><span class="cat">OSINT</span><span class="diff">Difficile</span></div>
-        <h4>L&#x27;endroit où l&#x27;on cessa de compter</h4>
-        <p>Challenge multi-étapes : coordonnées GPS dissimulées, recherche en sources ouvertes, message en morse dans un audio puis déchiffrement Vigenère.</p>
-      </div>
-      <div class="chal-card">
+        <h4>On cessa de compter</h4>
+        <p>Un tableur, une archive et une question : multi-étapes, du terrain à l&#x27;audio.</p>
+      </a>
+      <a class="chal-card link" href="chal-tentacules.html">
         <div class="chal-head"><span class="cat">Forensics</span><span class="diff">Difficile</span></div>
         <h4>Tentacules révélatrices</h4>
-        <p>Analyse d&#x27;une image disque (thème Doc Ock) : récupération de fichiers supprimés, reconstruction d&#x27;image et extraction par stéganographie LSB.</p>
-      </div>
+        <p>L&#x27;image disque du laboratoire abandonné du docteur Octopus.</p>
+      </a>
+      <a class="chal-card link" href="chal-corp-leak.html">
+        <div class="chal-head"><span class="cat">WiFi</span><span class="diff">Difficile</span></div>
+        <h4>Corp Leak</h4>
+        <p>Exfiltration via le réseau sans fil : une vraie borne WiFi émettait dans la salle.</p>
+      </a>
     </div>
   </div>
 </section>

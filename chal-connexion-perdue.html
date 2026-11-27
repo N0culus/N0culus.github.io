@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connexion perdue… · Arène CTF</title>
+<meta name="description" content="Challenge Misc conçu par Léo Gauthier pour Une nuit pour hacker 2026, rejouable en ligne.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/photo.png" type="image/png">
+</head>
+<body data-page="ctf">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="img/photo.png" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li><a href="documentation.html">Documentation</a></li><li><a href="aide-memoire.html">Mémo</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta"><a href="challenges.html">Arène</a> · Une nuit pour hacker 2026 · Misc</div>
+    <h1>Connexion perdue…</h1>
+    <div class="wu-meta">
+      <span class="os">Misc</span>
+      <span>Facile</span>
+      <span>100 pts</span>
+      <span>Auteur : N0culus</span>
+      <span class="solved-tag" data-solved="connexion-perdue" hidden>Résolu</span>
+    </div>
+  </div>
+</header>
+
+<section class="sub">
+  <div class="wrap chal-layout">
+    <figure class="chal-visual"><img src="challenges/img/connexion-perdue.webp" alt="Illustration du challenge Connexion perdue…" width="640" height="640" loading="eager"></figure>
+    <div class="chal-main">
+      <h3 class="sub-title">Énoncé</h3>
+      <blockquote class="enonce"><p>Guglielmo Marconi a révolutionné les communications radio. Cependant, certaines de ses transmissions semblent désordonnées…</p></blockquote>
+      
+      <h3 class="sub-title">Fichiers fournis</h3><div class="side dl"><a class="row" href="challenges/files/connexion-perdue/guglielmo_marconi.pcap" download="guglielmo_marconi.pcap"><b>guglielmo_marconi.pcap</b><span>225 Ko ↓</span></a></div>
+      <h3 class="sub-title">Valider le flag</h3>
+      <form class="flag-form" data-slug="connexion-perdue" autocomplete="off">
+        <input name="flag" aria-label="Flag" placeholder="NHK26{…}" spellcheck="false" autocapitalize="off" required>
+        <button class="btn primary" type="submit">Valider</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Fiche du challenge</h2>
+    <div class="wu-table"><table>
+      <tbody>
+        <tr><th scope="row">Événement</th><td>Une nuit pour hacker 2026 · CTF organisé au campus CCI Vaucluse (Avignon)</td></tr>
+        <tr><th scope="row">Catégorie</th><td>Misc · difficulté facile</td></tr>
+        <tr><th scope="row">Scoring</th><td>Dynamique (CTFd) : 100 points au départ, valeur qui baisse à chaque équipe qui le résout, jusqu'à 50 points après 15 résolutions.</td></tr>
+        <tr><th scope="row">Déploiement</th><td>Statique : un fichier fourni, aucun serveur.</td></tr>
+        <tr><th scope="row">Sur cette page</th><td>Identique à l'événement : télécharge la capture et analyse-la (Wireshark, tshark, scapy…).</td></tr>
+        <tr><th scope="row">Format du flag</th><td><code>NHK26{…}</code></td></tr>
+      </tbody>
+    </table></div>
+    <details class="spoiler">
+      <summary>Notions abordées (léger spoiler)</summary>
+      <p>Analyse de capture réseau (PCAP) : retrouver, parmi le bruit, les trames WiFi qui portent le message et les remettre dans le bon ordre.</p>
+    </details>
+    <div class="chal-nav">
+      <a href="chal-php-bienvenu.html">← PHP n&#x27;est pas le bienvenu</a>
+      <a href="challenges.html">Arène</a>
+      <a href="chal-meitner.html">Le secret nucléaire de Meitner →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon</footer>
+<script src="script.js" defer></script>
+<script src="challenges/arena-data.js" defer></script>
+<script src="challenges/arena.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corp Leak · Arène CTF</title>
+<meta name="description" content="Challenge WiFi conçu par Léo Gauthier pour Une nuit pour hacker 2026, rejouable en ligne.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/photo.png" type="image/png">
+</head>
+<body data-page="ctf">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="img/photo.png" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li><a href="documentation.html">Documentation</a></li><li><a href="aide-memoire.html">Mémo</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta"><a href="challenges.html">Arène</a> · Une nuit pour hacker 2026 · WiFi</div>
+    <h1>Corp Leak</h1>
+    <div class="wu-meta">
+      <span class="os">WiFi</span>
+      <span>Difficile</span>
+      <span>500 pts</span>
+      <span>Auteur : N0culus</span>
+      <span class="solved-tag" data-solved="corp-leak" hidden>Résolu</span>
+    </div>
+  </div>
+</header>
+
+<section class="sub">
+  <div class="wrap chal-layout">
+    <figure class="chal-visual"><svg class="chal-svg" viewBox="0 0 200 200" role="img" aria-label="Pictogramme WiFi"><circle cx="100" cy="100" r="96" fill="var(--ink)"/><g fill="none" stroke="var(--bg)" stroke-width="13" stroke-linecap="round"><path d="M46 88a76 76 0 0 1 108 0"/><path d="M66 110a48 48 0 0 1 68 0"/></g><circle cx="100" cy="138" r="11" fill="var(--accent)"/></svg></figure>
+    <div class="chal-main">
+      <h3 class="sub-title">Énoncé</h3>
+      <blockquote class="enonce"><p>Une entreprise a été compromise de l&#x27;intérieur.</p><p>Un employé a exfiltré des données sensibles via l&#x27;infrastructure réseau sans fil de la société. Une borne WiFi émet dans les environs de la salle. Les réseaux de l&#x27;entreprise suivent tous la convention de nommage « Corp- ».</p><p>À toi de retrouver ce qui a été caché avant qu&#x27;il ne soit trop tard.</p></blockquote>
+      
+      
+      <div class="offline"><b>Hors ligne</b>Ce challenge reposait sur une borne WiFi physique, présente dans la salle le soir de l'événement. Il est présenté ici pour mémoire, sans validation possible.</div>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Fiche du challenge</h2>
+    <div class="wu-table"><table>
+      <tbody>
+        <tr><th scope="row">Événement</th><td>Une nuit pour hacker 2026 · CTF organisé au campus CCI Vaucluse (Avignon)</td></tr>
+        <tr><th scope="row">Catégorie</th><td>WiFi · difficulté difficile</td></tr>
+        <tr><th scope="row">Scoring</th><td>Dynamique (CTFd) : 500 points au départ, valeur qui baisse à chaque équipe qui le résout, jusqu'à 300 points après 6 résolutions.</td></tr>
+        <tr><th scope="row">Déploiement</th><td>Matériel : une borne WiFi physique installée dans la salle pendant l'événement.</td></tr>
+        <tr><th scope="row">Sur cette page</th><td>Non rejouable en ligne : il faut être à portée de la borne.</td></tr>
+        <tr><th scope="row">Format du flag</th><td><code>NHK26{…}</code></td></tr>
+      </tbody>
+    </table></div>
+    <details class="spoiler">
+      <summary>Notions abordées (léger spoiler)</summary>
+      <p>Audit WiFi en conditions réelles : identifier la bonne borne parmi les réseaux environnants et analyser ce qu&#x27;elle émet.</p>
+    </details>
+    <div class="chal-nav">
+      <a href="chal-tentacules.html">← Tentacules révélatrices</a>
+      <a href="challenges.html">Arène</a>
+      <a href="chal-php-bienvenu.html">PHP n&#x27;est pas le bienvenu →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon</footer>
+<script src="script.js" defer></script>
+<script src="challenges/arena-data.js" defer></script>
+<script src="challenges/arena.js" defer></script>
+</body>
+</html>

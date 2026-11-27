@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le secret nucléaire de Meitner · Arène CTF</title>
+<meta name="description" content="Challenge Crypto conçu par Léo Gauthier pour Une nuit pour hacker 2026, rejouable en ligne.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/photo.png" type="image/png">
+</head>
+<body data-page="ctf">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="img/photo.png" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li><a href="documentation.html">Documentation</a></li><li><a href="aide-memoire.html">Mémo</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta"><a href="challenges.html">Arène</a> · Une nuit pour hacker 2026 · Crypto</div>
+    <h1>Le secret nucléaire de Meitner</h1>
+    <div class="wu-meta">
+      <span class="os">Crypto</span>
+      <span>Moyen</span>
+      <span>300 pts</span>
+      <span>Auteur : N0culus</span>
+      <span class="solved-tag" data-solved="meitner" hidden>Résolu</span>
+    </div>
+  </div>
+</header>
+
+<section class="sub">
+  <div class="wrap chal-layout">
+    <figure class="chal-visual"><img src="challenges/img/meitner.webp" alt="Illustration du challenge Le secret nucléaire de Meitner" width="640" height="640" loading="eager"></figure>
+    <div class="chal-main">
+      <h3 class="sub-title">Énoncé</h3>
+      <blockquote class="enonce"><p>Lise Meitner, pionnière de la physique nucléaire, a caché des notes cruciales sur la fission dans un code secret pendant ses recherches en exil.</p><p>Le message intercepté semble anodin… mais Meitner ne laissait jamais d&#x27;informations critiques à la vue de tous.</p></blockquote>
+      
+      <h3 class="sub-title">Fichiers fournis</h3><div class="side dl"><a class="row" href="challenges/files/meitner/message_chiffre.bin" download="message_chiffre.bin"><b>message_chiffre.bin</b><span>1 Ko ↓</span></a><a class="row" href="challenges/files/meitner/confidentiel.bin" download="confidentiel.bin"><b>confidentiel.bin</b><span>1 Ko ↓</span></a><a class="row" href="challenges/files/meitner/note_meitner.txt" download="note_meitner.txt"><b>note_meitner.txt</b><span>1 Ko ↓</span></a></div>
+      <h3 class="sub-title">Valider le flag</h3>
+      <form class="flag-form" data-slug="meitner" autocomplete="off">
+        <input name="flag" aria-label="Flag" placeholder="NHK26{…}" spellcheck="false" autocapitalize="off" required>
+        <button class="btn primary" type="submit">Valider</button>
+        <p class="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Fiche du challenge</h2>
+    <div class="wu-table"><table>
+      <tbody>
+        <tr><th scope="row">Événement</th><td>Une nuit pour hacker 2026 · CTF organisé au campus CCI Vaucluse (Avignon)</td></tr>
+        <tr><th scope="row">Catégorie</th><td>Crypto · difficulté moyen</td></tr>
+        <tr><th scope="row">Scoring</th><td>Dynamique (CTFd) : 300 points au départ, valeur qui baisse à chaque équipe qui le résout, jusqu'à 100 points après 15 résolutions.</td></tr>
+        <tr><th scope="row">Déploiement</th><td>Statique : trois fichiers fournis, aucun serveur.</td></tr>
+        <tr><th scope="row">Sur cette page</th><td>Identique à l'événement : tout se joue en local sur les fichiers.</td></tr>
+        <tr><th scope="row">Format du flag</th><td><code>NHK26{…}</code></td></tr>
+      </tbody>
+    </table></div>
+    <details class="spoiler">
+      <summary>Notions abordées (léger spoiler)</summary>
+      <p>Chiffrement XOR à clé répétée : une attaque à clair connu permet de récupérer la clé, puis de déchiffrer le second message.</p>
+    </details>
+    <div class="chal-nav">
+      <a href="chal-connexion-perdue.html">← Connexion perdue…</a>
+      <a href="challenges.html">Arène</a>
+      <a href="chal-back-to-the-pwnture.html">Back to the Pwn-ture →</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon</footer>
+<script src="script.js" defer></script>
+<script src="challenges/arena-data.js" defer></script>
+<script src="challenges/arena.js" defer></script>
+</body>
+</html>

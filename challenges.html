@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>L&#x27;arène · CTF</title>
+<meta name="description" content="Les challenges CTF conçus par Léo Gauthier pour Une nuit pour hacker 2026, rejouables en ligne.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="img/photo.png" type="image/png">
+</head>
+<body data-page="ctf">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="img/photo.png" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li><a href="documentation.html">Documentation</a></li><li><a href="aide-memoire.html">Mémo</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta"><a href="ctf.html">CTF</a> · Une nuit pour hacker 2026</div>
+    <h1>L'arène</h1>
+    <p>Les 8 challenges que j'ai conçus pour « Une nuit pour hacker 2026 », rejouables ici. Télécharge les fichiers, attaque les instances simulées, valide tes flags.</p>
+  </div>
+</header>
+
+<section class="sub">
+  <div class="wrap arena-top">
+    <div class="panel score">
+      <div class="facts">
+        <div><b><span id="sc-pts">0</span><small> / 2050</small></b><span>points</span></div>
+        <div><b><span id="sc-n">0</span><small> / 7</small></b><span>challenges résolus</span></div>
+      </div>
+      <div class="bar" aria-hidden="true"><i id="sc-bar"></i></div>
+      <button class="btn ghost reset" id="sc-reset" type="button">Réinitialiser ma progression</button>
+    </div>
+    <div class="panel rules">
+      <h3>Règles du jeu</h3>
+      <ul>
+        <li>Flags au format <code>NHK26{…}</code>. Ta progression reste dans ton navigateur.</li>
+        <li>Les services vulnérables (web, SQLi, reverse) sont <b>simulés dans ton navigateur</b> : ce site est statique, il n'y a aucun serveur derrière.</li>
+        <li>Donc rien à scanner ni à attaquer ici : tes outils (Burp, ffuf, scripts…) visent les instances simulées et les fichiers.</li>
+        <li>Les flags ne sont stockés que sous forme d'empreinte SHA-256 : lire le code source de la page ne donne pas les réponses.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Challenges</h2>
+    <div class="arena-grid">
+      <a class="a-card" href="chal-php-bienvenu.html" data-slug="php-bienvenu">
+        <div class="a-img"><img src="challenges/img/php-bienvenu.webp" alt="Illustration du challenge PHP n&#x27;est pas le bienvenu" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">SQLi</span><span class="diff">Facile</span></div>
+          <h4>PHP n&#x27;est pas le bienvenu</h4>
+          <span class="pts">50 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-connexion-perdue.html" data-slug="connexion-perdue">
+        <div class="a-img"><img src="challenges/img/connexion-perdue.webp" alt="Illustration du challenge Connexion perdue…" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">Misc</span><span class="diff">Facile</span></div>
+          <h4>Connexion perdue…</h4>
+          <span class="pts">100 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-meitner.html" data-slug="meitner">
+        <div class="a-img"><img src="challenges/img/meitner.webp" alt="Illustration du challenge Le secret nucléaire de Meitner" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">Crypto</span><span class="diff">Moyen</span></div>
+          <h4>Le secret nucléaire de Meitner</h4>
+          <span class="pts">300 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-back-to-the-pwnture.html" data-slug="back-to-the-pwnture">
+        <div class="a-img"><img src="challenges/img/back-to-the-pwnture.webp" alt="Illustration du challenge Back to the Pwn-ture" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">Reverse</span><span class="diff">Moyen</span></div>
+          <h4>Back to the Pwn-ture</h4>
+          <span class="pts">300 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-labo.html" data-slug="labo">
+        <div class="a-img"><img src="challenges/img/labo.webp" alt="Illustration du challenge Fichiers sensibles du labo" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">Web</span><span class="diff">Moyen</span></div>
+          <h4>Fichiers sensibles du labo</h4>
+          <span class="pts">300 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-on-cessa-de-compter.html" data-slug="on-cessa-de-compter">
+        <div class="a-img"><img src="challenges/img/on-cessa-de-compter.webp" alt="Illustration du challenge On cessa de compter" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">OSINT</span><span class="diff">Difficile</span></div>
+          <h4>On cessa de compter</h4>
+          <span class="pts">500 pts</span>
+        </div>
+      </a>
+      <a class="a-card" href="chal-tentacules.html" data-slug="tentacules">
+        <div class="a-img"><img src="challenges/img/tentacules.webp" alt="Illustration du challenge Tentacules révélatrices" width="640" height="640" loading="lazy"><span class="stamp" hidden>Résolu</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">Forensics</span><span class="diff">Difficile</span></div>
+          <h4>Tentacules révélatrices</h4>
+          <span class="pts">500 pts</span>
+        </div>
+      </a>
+      <a class="a-card off" href="chal-corp-leak.html" data-slug="corp-leak">
+        <div class="a-img"><svg class="chal-svg" viewBox="0 0 200 200" role="img" aria-label="Pictogramme WiFi"><circle cx="100" cy="100" r="96" fill="var(--ink)"/><g fill="none" stroke="var(--bg)" stroke-width="13" stroke-linecap="round"><path d="M46 88a76 76 0 0 1 108 0"/><path d="M66 110a48 48 0 0 1 68 0"/></g><circle cx="100" cy="138" r="11" fill="var(--accent)"/></svg><span class="stamp" hidden>Résolu</span><span class="stamp grey">Hors ligne</span></div>
+        <div class="a-body">
+          <div class="chal-head"><span class="cat">WiFi</span><span class="diff">Difficile</span></div>
+          <h4>Corp Leak</h4>
+          <span class="pts">500 pts</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon</footer>
+<script src="script.js" defer></script>
+<script src="challenges/arena-data.js" defer></script>
+<script src="challenges/arena.js" defer></script>
+</body>
+</html>
