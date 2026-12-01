@@ -112,7 +112,34 @@ git log --oneline
 
 ---
 
-## 8. Aide-mémoire express
+## 8. Sauvegarde automatique du site
+
+Le site est déjà présent à 3 endroits : **mon PC**, **GitHub** et **le site en ligne**. En plus, une sauvegarde complète part **automatiquement sur mon Google Drive**.
+
+- **Quoi** : un `git bundle` = tout le site **+ tout l'historique** dans un seul fichier.
+- **Où** : `GoogleDrive/Sauvegardes-site-portfolio/` (sur mon PC, remonte sur Drive).
+- **Quand** : tout seul **chaque dimanche ~20h** (se rattrape si le PC était éteint).
+- **Rotation** : les **8 dernières** sauvegardes sont gardées, les plus vieilles s'effacent seules.
+
+```bash
+# Lancer une sauvegarde tout de suite (sans attendre dimanche)
+systemctl --user start sauvegarde-portfolio.service
+
+# Voir quand aura lieu la prochaine
+systemctl --user list-timers sauvegarde-portfolio.timer
+```
+
+**Restaurer** le site depuis une sauvegarde (si besoin un jour) :
+
+```bash
+git clone ~/GoogleDrive/Sauvegardes-site-portfolio/portfolio-AAAA-MM-JJ.bundle site-restaure
+```
+
+> Fichiers de config (hors dépôt, à ne pas committer) : le script `~/.local/bin/sauvegarde-portfolio.sh` et la tâche `~/.config/systemd/user/sauvegarde-portfolio.{service,timer}`.
+
+---
+
+## 9. Aide-mémoire express
 
 ```bash
 git pull                     # récupérer la dernière version
