@@ -25,9 +25,10 @@ Comment fonctionne mon portfolio et comment le modifier avec GitHub.
 | `aide-memoire.html` + `memo-*.html` | Index des fiches mémo + les fiches |
 | `writeup-*.html`, `vps-*.html` | Write-ups HTB et docs VPS |
 | `style.css` | **Tout le design** (couleurs, polices, mise en page) |
+| `en/` | Version anglaise de 6 pages (accueil, alternance, BTS, Bachelor, Manager, CTF) |
 | `script.js` | Menu mobile, compteurs, frise, formulaire, zoom des images |
 | `img/` | Photos, logos, vignettes (`img/photo.webp` = ma photo, `photo-96.webp` = logo de la nav, `favicon.png`, `og-photo.jpg` = aperçu des liens partagés) |
-| `docs/` | Fichiers à télécharger (CV en PDF) |
+| `docs/` | Fichiers à télécharger (`CV_leo_GAUTHIER.pdf` en français, `CV_anglais_portfolio.pdf` en anglais pour `en/`) |
 
 ---
 
@@ -85,7 +86,16 @@ python3 -m http.server 8000
 
 ---
 
-## 6. Règles d'or
+## 6. Version anglaise (`en/`)
+
+- Seules **6 pages** sont traduites : `en/index.html`, `en/entreprise-alternance.html`, `en/formation-bts.html`, `en/formation-bachelor.html`, `en/formation-manager.html`, `en/ctf.html`.
+- Le reste (documentation, fiches mémo, arène, challenges, writeup) reste **en français** : les pages anglaises y renvoient avec la mention « in French ».
+- Le bouton **FR / EN** est dans la nav (`<li class="lang">`). Une page française sans traduction renvoie vers `en/index.html`.
+- Dans `en/`, les chemins remontent d'un dossier : `../style.css`, `../img/…`, `../script.js`, `../documentation.html`.
+- ⚠️ **Quand je modifie une de ces 6 pages en français, je reporte la modif dans sa version anglaise** (sinon les deux versions divergent).
+- Le formulaire de contact affiche ses messages en anglais tout seul sur les pages `lang="en"` (géré dans `script.js`).
+
+## 7. Règles d'or
 
 1. **Un commit = une idée**, avec un message clair (ex. `"Mise à jour page CTF"`).
 2. **Pull avant de commencer** si je bosse sur 2 ordis, pour éviter les conflits.
@@ -95,7 +105,7 @@ python3 -m http.server 8000
 
 ---
 
-## 7. Rattraper une erreur
+## 8. Rattraper une erreur
 
 ```bash
 # annuler mes modifs d'un fichier AVANT de commit
@@ -112,7 +122,7 @@ git log --oneline
 
 ---
 
-## 8. Sauvegarde automatique du site
+## 9. Sauvegarde automatique du site
 
 Le site est déjà présent à 3 endroits : **mon PC**, **GitHub** et **le site en ligne**. En plus, une sauvegarde complète part **automatiquement sur mon Google Drive**.
 
@@ -139,7 +149,7 @@ git clone ~/GoogleDrive/Sauvegardes-site-portfolio/portfolio-AAAA-MM-JJ.bundle s
 
 ---
 
-## 9. Aide-mémoire express
+## 10. Aide-mémoire express
 
 ```bash
 git pull                     # récupérer la dernière version

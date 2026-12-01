@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bachelor, Secure Digital Solutions Developer</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Bachelor, Secure Digital Solutions Developer: projects and documentation.">
+<link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bachelor.html">
+<link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bachelor.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+</head>
+<body data-page="formation">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="../img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Home</a></li><li class="dd"><a href="index.html#parcours">Background</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO, Systems &amp; Networks<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html" aria-current="page">Bachelor, Secure Digital Solutions Developer<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Master's level, IT Engineering Management, Cybersecurity<small>2025 – 2027 · ongoing</small></a></li><li><a href="entreprise-alternance.html">Work-study — Absys Informatique<small>2022 – present</small></a></li></ul></li><li><a href="index.html#projets">Projects</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="../documentation.html">Resources</a><ul class="dd-menu"><li><a href="../documentation.html" hreflang="fr">Documentation<small>Procedures and deployments · in French</small></a></li><li><a href="../aide-memoire.html" hreflang="fr">Cheat sheets<small>Technical notes · in French</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li><li class="lang"><a href="../formation-bachelor.html" hreflang="fr" lang="fr" title="Version française">FR</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta">2024 – 2025 · CCI Vaucluse / ESIEE-IT</div>
+    <h1>Bachelor, Secure Digital Solutions Developer</h1>
+    <p>One year combining application development with security by design, with a team project run using SCRUM.</p>
+  </div>
+</header>
+
+<section class="sub"><div class="wrap">
+<h2>Project: ITWay</h2>
+<div class="case">
+  <div class="panel">
+    <h3>Context</h3>
+    <p>In a team of three, run with SCRUM: build the complete infrastructure of the fictitious company ITWay, with dockerized services, a GNS3 network model and automated deployment with Ansible.</p>
+    <h3>My role</h3>
+    <ul>
+      <li><strong>Email</strong>: Postfix, Dovecot and MariaDB, Roundcube webmail, mailboxes managed with PostfixAdmin, relay in the DMZ and TLS</li>
+      <li><strong>Authentication</strong>: email login with Windows credentials, via LDAP against Active Directory</li>
+      <li><strong>Active Directory</strong>: OUs and groups created with PowerShell scripts, roaming profiles, security GPOs, RDP and auditing, network shares</li>
+      <li><strong>Stormshield firewall</strong>: commissioning, VLANs and DHCP, routing</li>
+    </ul>
+    <h3>Problems solved</h3>
+    <p>I kept an incident log (symptom, cause, fix): certificate permissions, flows blocked between the DMZ and the LAN, Postfix refusing to start because a <code>submission</code> block sat in the wrong file, emails that could not be sent from Roundcube…</p>
+    <div class="chips"><span>Docker</span><span>Postfix</span><span>Dovecot</span><span>Roundcube</span><span>LDAP</span><span>Active Directory</span><span>PowerShell</span><span>Stormshield</span><span>GNS3</span><span>Ansible</span><span>SCRUM</span></div>
+  </div>
+  <div class="shot"><img src="../img/itway-schema.webp" alt="ITWay infrastructure diagram (labels in French)" loading="lazy" onerror="this.remove()"></div>
+</div>
+<p class="ondemand">The full technical report is available on request: <a href="index.html#contact">contact me</a>.</p>
+</div></section>
+
+<section class="sub"><div class="wrap"><h2>Skills used</h2>
+<div class="chips"><span>Docker</span><span>Ansible</span><span>Stormshield</span><span>Postfix/Dovecot</span><span>Active Directory</span><span>GNS3</span><span>Git/GitHub</span><span>SCRUM</span></div>
+<a class="back" href="index.html#parcours" style="margin-top:2rem">← Back to background</a>
+</div></section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon, France</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

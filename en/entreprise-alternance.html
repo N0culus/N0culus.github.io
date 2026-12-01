@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work-study - Absys Informatique</title>
+<meta name="description" content="Four years of work-study at Absys Informatique: day-to-day work, notable projects and technical environment.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="alternate" hreflang="fr" href="https://n0culus.github.io/entreprise-alternance.html">
+<link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/entreprise-alternance.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+</head>
+<body data-page="formation">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="../img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Home</a></li><li class="dd"><a href="index.html#parcours">Background</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO, Systems &amp; Networks<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor, Secure Digital Solutions Developer<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Master's level, IT Engineering Management, Cybersecurity<small>2025 – 2027 · ongoing</small></a></li><li><a href="entreprise-alternance.html" aria-current="page">Work-study — Absys Informatique<small>2022 – present</small></a></li></ul></li><li><a href="index.html#projets">Projects</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="../documentation.html">Resources</a><ul class="dd-menu"><li><a href="../documentation.html" hreflang="fr">Documentation<small>Procedures and deployments · in French</small></a></li><li><a href="../aide-memoire.html" hreflang="fr">Cheat sheets<small>Technical notes · in French</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li><li class="lang"><a href="../entreprise-alternance.html" hreflang="fr" lang="fr" title="Version française">FR</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta">2022 – present · Absys Informatique, Cavaillon</div>
+    <h1>Work-study: Systems / Network &amp; Cybersecurity Administrator</h1>
+    <p>Since 2022, alongside my studies, at an IT services provider that manages the infrastructure of more than 600 businesses: SMEs, local authorities, healthcare and legal practices. In France, this “alternance” contract means splitting my time between school and the company.</p>
+  </div>
+</header>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Key figures</h2>
+    <div class="panel">
+      <div class="facts">
+        <div><b>4</b><span>years of work-study</span></div>
+        <div><b>600+</b><span>client businesses</span></div>
+        <div><b>~80</b><span>tickets a day for the hotline team</span></div>
+        <div><b>90 %</b><span>of SLA response times met</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Day-to-day work</h2>
+    <div class="case">
+      <div class="panel">
+        <h3>Hotline and remote support</h3>
+        <p>I handle tickets on my own, with a 4-hour response commitment for clients under contract. When a fault cannot be diagnosed remotely, I go on site.</p>
+        <p>Example: a client's entire network went down. By unplugging equipment one by one, rack after rack, I isolated a loop created by two cables plugged into each other. The network was back within the 4-hour window.</p>
+      </div>
+      <div class="panel">
+        <h3>Workstations, servers and field work</h3>
+        <ul>
+          <li>Standardized setup of about 6 workstations a week: business software, updates, monitoring agent, on-site installation</li>
+          <li>Active Directory, Microsoft 365 and Exchange administration</li>
+          <li>Cabling: running cables, crimping RJ45 to T568B, tracing outlets with a tone probe</li>
+          <li>Deployment and central management of UniFi Wi-Fi access points</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Notable projects</h2>
+    <div class="missions">
+      <div class="panel" id="filtrage-fortigate">
+        <span class="label">Network security</span>
+        <h3>Filtering policy across a multi-site Fortigate fleet</h3>
+        <p>I mapped the flows each server needs (directory, file shares, ERP, printing), then cut the rules down to the strict minimum: LAN to Internet, SSL VPN and IPsec VPN to the LAN. Enabled at headquarters first, then rolled out to every site on my own initiative.</p>
+        <p class="hurdle"><b>Challenge</b> As soon as it went live, the IP phones went silent and the alarm system became unreachable. I added the missing rules for both services.</p>
+      </div>
+      <div class="panel" id="alertes-rdp">
+        <span class="label">Detection</span>
+        <h3>Alerts on out-of-hours RDP logins</h3>
+        <p>I deployed the Grafana Alloy agent on client servers to collect RDP logon events (TerminalServices logs), then built dashboards and email alerts for logins at night and on weekends.</p>
+        <p class="hurdle"><b>Challenge</b> Extracting the account name from raw logs: I learned regular expressions to do it.</p>
+      </div>
+      <div class="panel">
+        <span class="label">Network</span>
+        <h3>Taking over the infrastructure of a client formed by a merger</h3>
+        <p>VLANs to separate the networks of the two former companies, a Hyper-V server with Active Directory (installed on my own) and RDS, shares mapped by script. A point-to-point wireless link between two buildings, then a Starlink backup link carried in a dedicated VLAN, with automatic failover on the Fortigate (ping monitor).</p>
+        <p class="hurdle"><b>Challenge</b> The antennas refused to pair. After a successful test at the office, the culprit turned out to be a faulty cable.</p>
+      </div>
+      <div class="panel">
+        <span class="label">Backup</span>
+        <h3>Off-site Veeam backups on rotating disks</h3>
+        <p>4 VMs and 2.5 TB backed up every night to one of 5 external disks. A PowerShell script detects which disk is plugged in, starts the matching job and retries up to 3 times on failure.</p>
+        <p class="hurdle"><b>Challenge</b> The server's USB 2.0 ports did not recognize the disks, even after updating the iDRAC with Dell support. Solution: use the only USB 3.0 port, with an extension cable for the client.</p>
+      </div>
+      <div class="panel">
+        <span class="label">Network</span>
+        <h3>Fortinet site-to-site IPsec VPN</h3>
+        <p>Connecting a client's new site abroad: configured in two weeks with a colleague, router preconfigured then shipped, access tests to the main site's servers.</p>
+      </div>
+      <div class="panel">
+        <span class="label">Systems</span>
+        <h3>Server replacement and Microsoft 365 migration</h3>
+        <p>New Hyper-V server with 4 VMs (directory, SQL, RDS, Veeam) and cutover within a week. Migrated 11 OVH mailboxes to Microsoft 365, including fixing a stuck MFA enrollment.</p>
+      </div>
+    </div>
+    <p class="ondemand">Projects taken from my 2024 – 2025 company report. Clients deliberately anonymized.</p>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>Technical environment</h2>
+    <div class="chips">
+      <span>Fortinet / Fortigate</span><span>IPsec &amp; SSL VPN</span><span>UniFi</span><span>Windows Server</span><span>Hyper-V</span><span>Active Directory</span><span>RDS</span>
+      <span>Microsoft 365</span><span>Exchange</span><span>Veeam B&amp;R</span><span>PowerShell</span><span>Grafana / Alloy</span><span>Starlink</span>
+    </div>
+  </div>
+</section>
+
+<section class="sub">
+  <div class="wrap">
+    <h2>What I take from it</h2>
+    <div class="panel full">
+      <p>The Fortigate filtering policy was my first assignment directly tied to cybersecurity. It taught me that a rule is also judged in production: on the day it went live, the client could not hear anything on the phone. If I did it again, I would involve users more in testing before rolling it out everywhere.</p>
+    </div>
+    <a class="back" href="index.html#parcours" style="margin-top:2rem">← Back to background</a>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon, France</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

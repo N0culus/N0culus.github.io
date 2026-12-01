@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IT Engineering Management, Cybersecurity</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Master's-level IT Engineering Management, Cybersecurity track: projects and documentation."
+<link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-manager.html">
+<link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-manager.html>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+<style>
+.schema{margin:0 0 2rem}
+.schema-box{border:1.5px solid var(--ink);background:var(--bg);box-shadow:8px 8px 0 var(--accent);overflow-x:auto}
+.schema-box svg{display:block;width:100%;min-width:980px;height:auto}
+.schema .cap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.3rem 1.5rem;font-family:var(--mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-top:1rem}
+.schema .zone{fill:none;stroke:var(--ink);stroke-width:1.5}
+.schema .tab{fill:var(--ink)}
+.schema .tabt{font:500 11px var(--mono);letter-spacing:.07em;fill:var(--bg)}
+.schema .tabr{font:400 11px var(--mono);fill:var(--bg);opacity:.8}
+.schema .box{fill:var(--bg2);stroke:var(--ink);stroke-width:1}
+.schema .chip{fill:var(--bg2);stroke:var(--line);stroke-width:1}
+.schema .hi{fill:var(--bg2);stroke:var(--ink);stroke-width:1.5}
+.schema .shadow{fill:var(--ink)}
+.schema .dash{fill:none;stroke:var(--accent);stroke-width:1.2;stroke-dasharray:5 4}
+.schema .ext{fill:none;stroke:var(--ink);stroke-width:1.2;stroke-dasharray:4 3}
+.schema .osd{fill:var(--bg);stroke:var(--ink);stroke-width:1}
+.schema .t{font:800 14px var(--sans);font-stretch:80%;letter-spacing:.02em;fill:var(--ink)}
+.schema .m{font:400 11px var(--mono);fill:var(--muted)}
+.schema .mx{font:400 11px var(--mono);fill:var(--ink)}
+.schema .s{font:400 10px var(--mono);fill:var(--muted)}
+.schema .tag{font:500 11px var(--mono);fill:var(--accent)}
+.schema .big{font:900 46px var(--sans);font-stretch:70%;fill:var(--ink)}
+.schema .l{stroke:var(--ink);stroke-width:1.5;fill:none}
+.schema .la{stroke:var(--accent);stroke-width:2;fill:none}
+.schema .ld{stroke:var(--ink);stroke-width:1.2;fill:none;stroke-dasharray:5 4}
+.schema .mk-i{fill:var(--ink)}
+.schema .mk-a{fill:var(--accent)}
+</style>
+</head>
+<body data-page="formation">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="../img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Home</a></li><li class="dd"><a href="index.html#parcours">Background</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO, Systems &amp; Networks<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor, Secure Digital Solutions Developer<small>2024 – 2025</small></a></li><li><a href="formation-manager.html" aria-current="page">Master's level, IT Engineering Management, Cybersecurity<small>2025 – 2027 · ongoing</small></a></li><li><a href="entreprise-alternance.html">Work-study — Absys Informatique<small>2022 – present</small></a></li></ul></li><li><a href="index.html#projets">Projects</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="../documentation.html">Resources</a><ul class="dd-menu"><li><a href="../documentation.html" hreflang="fr">Documentation<small>Procedures and deployments · in French</small></a></li><li><a href="../aide-memoire.html" hreflang="fr">Cheat sheets<small>Technical notes · in French</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li><li class="lang"><a href="../formation-manager.html" hreflang="fr" lang="fr" title="Version française">FR</a></li></ul>
+  </div>
+</nav>
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta">2025 – 2027 (ongoing) · CCI Vaucluse / ESIEE-IT</div>
+    <h1>IT Engineering Management, Cybersecurity track</h1>
+    <p>A Master's-level (Bac+5) program focused on audit, penetration testing and information security, taken on a work-study basis. The diploma is registered as RNCP 35435, French level 7.</p>
+  </div>
+</header>
+
+<section class="sub"><div class="wrap">
+<h2>Project: CTF « Une nuit pour hacker »</h2>
+<div class="panel">
+    <div class="facts">
+      <div><b>150+</b><span>participants</span></div>
+      <div><b>130+</b><span>challenges</span></div>
+    </div>
+    <h3>What I did</h3>
+    <ul>
+      <li>Co-organized the event</li>
+      <li>Designed 8 challenges (WiFi, Web, SQLi, Reverse, Crypto, Forensics, OSINT, Misc), <a class="back" href="../challenges.html" hreflang="fr">playable in the arena</a></li>
+      <li>Hosting infrastructure on Proxmox, behind a Fortigate firewall</li>
+    </ul>
+    <h3>Challenges and lessons learned</h3>
+    <ul>
+      <li>I deployed Ceph distributed storage before forming the Proxmox cluster. It should have been the other way round: build the cluster first, then Ceph on top.</li>
+      <li>The switch we were given did not route as planned. We moved routing to an edge Fortigate, which also became the fallback solution.</li>
+    </ul>
+    <div class="chips"><span>Proxmox</span><span>Ceph</span><span>Fortigate</span><span>Cisco</span><span>CTFd</span><span>Galera</span><span>Ansible</span><span>Docker</span></div>
+    <a class="back" href="ctf.html">See the CTF page &rarr;</a>
+  </div>
+
+  <h3 class="sub-title">Infrastructure diagram</h3>
+  <div class="schema">
+    <div class="schema-box">
+  <svg viewBox="0 0 1200 840" role="img" aria-labelledby="svgt svgd">
+    <title id="svgt">NHK26 CTF infrastructure diagram</title>
+    <desc id="svgd">Internet, Fortigate firewall, Cisco L3 switch, then three VLANs: COMPET (players, CTFd, Docker), MGMT (Proxmox, Galera, monitoring) and SYNC (Ceph).</desc>
+    <defs>
+      <marker id="ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-i"/></marker>
+      <marker id="aa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" class="mk-a"/></marker>
+    </defs>
+    <text class="s" x="20" y="30">LEGEND</text>
+    <line class="l" x1="20" y1="50" x2="60" y2="50"/><text class="m" x="74" y="54">network link</text>
+    <line class="la" x1="20" y1="74" x2="60" y2="74" marker-end="url(#aa)"/><text class="m" x="74" y="78">allowed inter-VLAN flow</text>
+    <line class="ld" x1="20" y1="98" x2="60" y2="98" marker-end="url(#ai)"/><text class="m" x="74" y="102">monitoring data</text>
+    <rect class="dash" x="20" y="114" width="40" height="16"/><text class="m" x="74" y="127">filtering rule</text>
+    <rect class="ext" x="20" y="150" width="360" height="92"/>
+    <text class="t" x="34" y="174">BACKUP · L3-CTF2026</text>
+    <text class="m" x="34" y="194">Cisco 2960X: firewall + routing</text>
+    <text class="m" x="34" y="210">takes over if the Fortigate</text>
+    <text class="m" x="34" y="226">or the L2 goes down</text>
+    <text class="s" x="900" y="30">SERVICE CONTINUITY</text>
+    <text class="big" x="900" y="76"><tspan fill="var(--accent)">&lt;</tspan>15</text>
+    <text class="s" x="900" y="92">RTO · MINUTES</text>
+    <text class="big" x="1040" y="76"><tspan fill="var(--accent)">&lt;</tspan>10</text>
+    <text class="s" x="1040" y="92">RPO · MINUTES</text>
+    <text class="m" x="900" y="116">daily backup</text>
+    <text class="m" x="900" y="131">monthly restore test</text>
+    <rect class="ext" x="470" y="20" width="260" height="40"/>
+    <text class="t" x="600" y="45" text-anchor="middle">INTERNET</text>
+    <line class="l" x1="600" y1="60" x2="600" y2="92" marker-end="url(#ai)"/>
+    <rect class="box" x="440" y="92" width="320" height="64"/>
+    <text class="t" x="456" y="115">FORTIGATE FIREWALL</text>
+    <text class="m" x="456" y="133">firewall + inter-VLAN routing · ACL · PBR</text>
+    <text class="m" x="456" y="147">212.1 · 213.1 · 10.10.0.6</text>
+    <line class="l" x1="600" y1="156" x2="600" y2="188" marker-end="url(#ai)"/>
+    <text class="s" x="612" y="176">PBR</text>
+    <rect class="shadow" x="406" y="194" width="400" height="74"/>
+    <rect class="hi" x="400" y="188" width="400" height="74"/>
+    <text class="t" x="416" y="212">L2-CTF2026 · CISCO 2960X</text>
+    <text class="m" x="416" y="230">distribution switch · 802.1Q trunk</text>
+    <text class="m" x="416" y="246">VLAN gateways hosted on the Fortigate</text>
+    <path class="l" d="M600 262V300M200 300H1000M200 300V330M600 300V330M1000 300V330"/>
+    <text class="s" x="212" y="321">GW 213.254</text>
+    <text class="s" x="612" y="321">GW 212.254</text>
+    <text class="s" x="1012" y="321">GW 10.10.0.6</text>
+    <rect class="zone" x="20" y="330" width="360" height="500"/>
+    <rect class="tab" x="20" y="330" width="360" height="28"/>
+    <text class="tabt" x="34" y="349">VLAN 30 · COMPET</text>
+    <text class="tabr" x="366" y="349" text-anchor="end">192.168.213.0/24</text>
+    <rect class="box" x="40" y="378" width="320" height="72"/>
+    <text class="t" x="54" y="402">PLAYERS</text>
+    <text class="m" x="54" y="420">Wi-Fi NHK26WIFI · wired · 2 h DHCP</text>
+    <text class="m" x="54" y="436">client-to-client isolation (P2P drop)</text>
+    <line class="l" x1="200" y1="450" x2="200" y2="478" marker-end="url(#ai)"/>
+    <rect class="box" x="40" y="478" width="320" height="52"/>
+    <text class="t" x="54" y="502">ACCESS SWITCH</text>
+    <text class="m" x="54" y="520">213.2 · cascaded from the L2 (Gi1/0/24)</text>
+    <line class="l" x1="200" y1="530" x2="200" y2="558" marker-end="url(#ai)"/>
+    <rect class="shadow" x="46" y="564" width="320" height="108"/>
+    <rect class="hi" x="40" y="558" width="320" height="108"/>
+    <text class="t" x="54" y="582">CTFD + MAXSCALE</text>
+    <text class="tag" x="346" y="582" text-anchor="end">.10</text>
+    <text class="mx" x="54" y="602">Nginx :443 → Gunicorn → CTFd</text>
+    <text class="m" x="54" y="618">Redis · local MaxScale (3306)</text>
+    <text class="m" x="54" y="634">UFW · Fail2Ban</text>
+    <text class="m" x="54" y="650">Zabbix and Wazuh agents</text>
+    <line class="l" x1="200" y1="672" x2="200" y2="694" marker-end="url(#ai)"/>
+    <rect class="box" x="40" y="694" width="320" height="100"/>
+    <text class="t" x="54" y="718">DOCKER VM</text>
+    <text class="tag" x="346" y="718" text-anchor="end">.11</text>
+    <text class="mx" x="54" y="736">challenges · challenges-net network</text>
+    <text class="m" x="54" y="752">local registry :5000 · CI/CD runner</text>
+    <text class="m" x="54" y="768">ports 32768–60999 open to players</text>
+    <text class="m" x="54" y="784">isolated containers (DOCKER-USER)</text>
+    <rect class="zone" x="400" y="330" width="400" height="500"/>
+    <rect class="tab" x="400" y="330" width="400" height="28"/>
+    <text class="tabt" x="414" y="349">VLAN 20 · MGMT</text>
+    <text class="tabr" x="786" y="349" text-anchor="end">192.168.212.0/24</text>
+    <rect class="box" x="420" y="378" width="360" height="132"/>
+    <text class="t" x="434" y="400">CLUSTER PROXMOX · HA</text>
+    <text class="tag" x="766" y="400" text-anchor="end">3 × HP</text>
+    <rect class="chip" x="436" y="412" width="104" height="44"/><text class="mx" x="446" y="431">NHKproxmox1</text><text class="m" x="446" y="446">.212.11</text>
+    <rect class="chip" x="548" y="412" width="104" height="44"/><text class="mx" x="558" y="431">NHKproxmox2</text><text class="m" x="558" y="446">.212.12</text>
+    <rect class="chip" x="660" y="412" width="104" height="44"/><text class="mx" x="670" y="431">NHKproxmox3</text><text class="m" x="670" y="446">.212.13</text>
+    <text class="m" x="434" y="478">RAID 1 OS · vmbr1 bridge for Ceph</text>
+    <text class="m" x="434" y="494">HA: VMs auto-restart on another node</text>
+    <rect class="box" x="420" y="530" width="360" height="134"/>
+    <text class="t" x="434" y="552">MARIADB GALERA</text>
+    <text class="tag" x="766" y="552" text-anchor="end">quorum 2/3</text>
+    <rect class="chip" x="436" y="564" width="104" height="44"/><text class="mx" x="446" y="583">node1</text><text class="m" x="446" y="598">.212.31</text>
+    <rect class="chip" x="548" y="564" width="104" height="44"/><text class="mx" x="558" y="583">node2</text><text class="m" x="558" y="598">.212.32</text>
+    <rect class="chip" x="660" y="564" width="104" height="44"/><text class="mx" x="670" y="583">node3</text><text class="m" x="670" y="598">.212.33</text>
+    <text class="m" x="434" y="630">automatic failover via MaxScale</text>
+    <text class="m" x="434" y="646">dump every 30 min on node3 · 24 h</text>
+    <rect class="box" x="420" y="684" width="172" height="64"/>
+    <text class="t" x="434" y="706">ZABBIX</text><text class="tag" x="578" y="706" text-anchor="end">.19</text>
+    <text class="m" x="434" y="724">push agents · SNMP</text>
+    <text class="m" x="434" y="738">quorum · Fail2Ban</text>
+    <rect class="box" x="608" y="684" width="172" height="64"/>
+    <text class="t" x="622" y="706">WAZUH</text><text class="tag" x="766" y="706" text-anchor="end">.18</text>
+    <text class="m" x="622" y="724">SIEM · active response</text>
+    <text class="m" x="622" y="738">5-min IP ban</text>
+    <rect class="chip" x="420" y="764" width="112" height="22"/><text class="mx" x="432" y="779">ANSIBLE .17</text>
+    <rect class="chip" x="544" y="764" width="112" height="22"/><text class="mx" x="556" y="779">TAILSCALE .16</text>
+    <rect class="chip" x="668" y="764" width="112" height="22"/><text class="mx" x="680" y="779">NTP .14</text>
+    <rect class="chip" x="420" y="794" width="360" height="26"/>
+    <text class="mx" x="432" y="811">Wi-Fi controller .5 → 3 APs (.6 · .7 · .8)</text>
+    <rect class="zone" x="820" y="330" width="360" height="500"/>
+    <rect class="tab" x="820" y="330" width="360" height="28"/>
+    <text class="tabt" x="834" y="349">VLAN 10 · SYNC</text>
+    <text class="tabr" x="1166" y="349" text-anchor="end">10.10.0.0/29</text>
+    <rect class="box" x="840" y="378" width="320" height="232"/>
+    <text class="t" x="854" y="400">CEPH STORAGE</text>
+    <text class="tag" x="1146" y="400" text-anchor="end">pool ×3</text>
+    <rect class="chip" x="852" y="412" width="94" height="150"/>
+    <text class="mx" x="862" y="430">Proxmox 1</text><text class="m" x="862" y="446">10.10.0.1</text><text class="s" x="862" y="460">Gi1/0/21</text>
+    <rect class="osd" x="862" y="472" width="74" height="20"/><text class="s" x="872" y="486">OSD 1 TB</text>
+    <rect class="osd" x="862" y="498" width="74" height="20"/><text class="s" x="872" y="512">OSD 1 TB</text>
+    <rect class="osd" x="862" y="524" width="74" height="20"/><text class="s" x="872" y="538">OSD 1 TB</text>
+    <rect class="chip" x="954" y="412" width="94" height="150"/>
+    <text class="mx" x="964" y="430">Proxmox 2</text><text class="m" x="964" y="446">10.10.0.2</text><text class="s" x="964" y="460">Gi1/0/22</text>
+    <rect class="osd" x="964" y="472" width="74" height="20"/><text class="s" x="974" y="486">OSD 1 TB</text>
+    <rect class="osd" x="964" y="498" width="74" height="20"/><text class="s" x="974" y="512">OSD 1 TB</text>
+    <rect class="osd" x="964" y="524" width="74" height="20"/><text class="s" x="974" y="538">OSD 1 TB</text>
+    <rect class="chip" x="1056" y="412" width="94" height="150"/>
+    <text class="mx" x="1066" y="430">Proxmox 3</text><text class="m" x="1066" y="446">10.10.0.3</text><text class="s" x="1066" y="460">Gi1/0/23</text>
+    <rect class="osd" x="1066" y="472" width="74" height="20"/><text class="s" x="1076" y="486">OSD 1 TB</text>
+    <rect class="osd" x="1066" y="498" width="74" height="20"/><text class="s" x="1076" y="512">OSD 1 TB</text>
+    <rect class="osd" x="1066" y="524" width="74" height="20"/><text class="s" x="1076" y="538">OSD 1 TB</text>
+    <text class="m" x="854" y="584">MON + MGR on every node</text>
+    <text class="m" x="854" y="598">3 OSDs per node · single-disk RAID 0</text>
+    <rect class="dash" x="840" y="630" width="320" height="68"/>
+    <text class="t" x="854" y="652">ACL_VLAN10_SYNC</text>
+    <text class="m" x="854" y="670">traffic allowed within the /29 only</text>
+    <text class="m" x="854" y="686">all else blocked and logged</text>
+    <rect class="dash" x="840" y="716" width="320" height="100"/>
+    <text class="t" x="854" y="738">INTER-VLAN ISOLATION</text>
+    <text class="m" x="854" y="758">players ↔ management: denied</text>
+    <text class="m" x="854" y="774">players and MGMT → Ceph: denied</text>
+    <text class="mx" x="854" y="796">only exception: CTFd → Galera</text>
+    <text class="m" x="854" y="810">ports 3306 and 22</text>
+    <line class="la" x1="360" y1="600" x2="420" y2="600" marker-end="url(#aa)"/>
+    <rect x="371" y="591" width="38" height="18" fill="var(--bg)"/><text class="tag" x="390" y="604" text-anchor="middle">3306</text>
+    <line class="ld" x1="360" y1="724" x2="420" y2="724" marker-end="url(#ai)"/>
+    <rect x="364" y="715" width="52" height="18" fill="var(--bg)"/><text class="s" x="390" y="728" text-anchor="middle">agents</text>
+    <line class="l" x1="780" y1="442" x2="840" y2="442" marker-start="url(#ai)" marker-end="url(#ai)"/>
+    <rect x="787" y="433" width="46" height="18" fill="var(--bg)"/><text class="s" x="810" y="446" text-anchor="middle">vmbr1</text>
+  </svg>
+
+    </div>
+    <div class="cap"><span>Fig. 1 &middot; Logical topology, shortened addresses (212.x = 192.168.212.x)</span><span>CTF team 2026</span></div>
+  </div>
+
+  <div class="facts">
+    <div><b>3</b><span>isolated VLANs</span></div>
+    <div><b>3+3</b><span>Proxmox and Galera nodes</span></div>
+    <div><b>&times;3</b><span>Ceph replication</span></div>
+    <div><b>1</b><span>git push to deploy</span></div>
+  </div>
+
+  <h3 class="sub-title">Design principles</h3>
+  <div class="panel">
+    <div class="steps">
+      <div><h4>Isolation</h4><p>Players never reach the management VLAN. Only the CTFd VM crosses over to the Galera nodes, and challenge containers are locked down with <code>DOCKER-USER</code> rules.</p></div>
+      <div><h4>High availability</h4><p>The Proxmox cluster restarts the VMs of a failed node. Galera keeps quorum with 2 nodes out of 3, and MaxScale redirects traffic in about 2 seconds, with no outage visible to players.</p></div>
+      <div><h4>Monitoring</h4><p>Zabbix tracks availability and resources, Wazuh detects attacks and automatically bans the offending IPs for 5 minutes.</p></div>
+      <div><h4>Deployment</h4><p>A <code>git push</code> to <code>main</code> triggers a GitLab CI/CD pipeline: manifest validation, Dockerfile linting, image builds, then challenge creation through the CTFd API.</p></div>
+      <div><h4>Maintenance</h4><p>Mandatory snapshot before any change, Ceph health check, change log and a documented rollback procedure.</p></div>
+    </div>
+  </div></div></section>
+
+<section class="sub"><div class="wrap">
+<h2>Technical thesis</h2>
+<div class="case">
+  <div class="panel">
+    <h3>“To what extent can companies take back control of their data?”</h3>
+    <p>Thesis written in a pair. It compares the alternatives (European cloud, open source, self-hosting) and demonstrates their feasibility with a Mailcow and Nextcloud deployment on an OVH VPS in France.</p>
+    <p>Conclusion: it is possible and viable, as long as the solution matches each organization's skills and resources.</p>
+    <ul>
+      <li>Digital sovereignty and dependence on cloud providers</li>
+      <li>The GDPR framework</li>
+      <li>Sovereign cloud alternatives</li>
+    </ul>
+    <div class="chips"><span>Digital sovereignty</span><span>GDPR</span><span>Mailcow</span><span>Nextcloud</span><span>OVH</span></div>
+  </div>
+  <div class="shot"><img src="../img/architecture_vps_privatiq_16_9.webp" alt="Architecture of the VPS deployed for the thesis (labels in French)" loading="lazy" onerror="this.remove()"></div>
+</div>
+<h3 class="sub-title">In practice: self-hosted infrastructure</h3>
+<div class="panel">
+  <p>To prove it can be done, I deployed and documented a complete self-hosted stack on a VPS: secure server setup, Docker, Mailcow email, Nextcloud with video calls (Talk + Coturn), local and off-site backups, then a security audit.</p>
+  <div class="chips"><span>VPS</span><span>Docker</span><span>Mailcow</span><span>Nextcloud</span><span>Talk / Coturn</span><span>rsync</span><span>Fail2Ban</span></div>
+  <a class="back" href="../documentation.html#vps" hreflang="fr">See the 9 deployment guides (in French) →</a>
+</div>
+<p class="ondemand">The full thesis (in French) is available on request: <a href="index.html#contact">contact me</a>.</p>
+</div></section>
+
+<section class="sub"><div class="wrap"><h2>Skills used</h2>
+<div class="chips"><span>Pentest</span><span>Audit</span><span>CTF</span><span>Cryptography</span><span>GDPR</span></div>
+<a class="back" href="index.html#parcours" style="margin-top:2rem">← Back to background</a>
+</div></section>
+</main>
+<footer>© <span id="y"></span> Léo Gauthier — Avignon, France</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

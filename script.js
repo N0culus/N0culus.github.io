@@ -4,6 +4,7 @@ burger.addEventListener('click',()=>{const o=links.classList.toggle('open');burg
 links.addEventListener('click',()=>links.classList.remove('open'));
 document.getElementById('y').textContent=new Date().getFullYear();
 
+const EN=document.documentElement.lang==='en';
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
 /* Nav active */
@@ -47,12 +48,12 @@ if(f)f.addEventListener('submit',async e=>{
   e.preventDefault();
   const st=document.getElementById('status');
   if(f.action.includes('VOTRE_ID')){st.className='status err';st.textContent="Formulaire non configuré : remplacer VOTRE_ID par l'identifiant Formspree.";return}
-  st.className='status';st.textContent='Envoi en cours…';
+  st.className='status';st.textContent=EN?'Sending…':'Envoi en cours…';
   try{
     const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
     if(!r.ok)throw 0;
-    f.reset();st.className='status ok';st.textContent='Message envoyé, merci. Je vous répondrai rapidement.';
-  }catch{st.className='status err';st.textContent="L'envoi a échoué. Écrivez-moi directement par email."}
+    f.reset();st.className='status ok';st.textContent=EN?'Message sent, thank you. I will get back to you soon.':'Message envoyé, merci. Je vous répondrai rapidement.';
+  }catch{st.className='status err';st.textContent=EN?'Sending failed. Please email me directly.':"L'envoi a échoué. Écrivez-moi directement par email."}
 });
 
 /* Zoom sur les captures (.shot) : clic pour agrandir, clic pour réduire */

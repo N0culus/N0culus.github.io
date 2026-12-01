@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CTF &amp; Cybersecurity</title>
+<meta name="description" content="CTFs, HackTheBox, designed challenges and writeups by Léo Gauthier.">
+<link rel="alternate" hreflang="fr" href="https://n0culus.github.io/ctf.html">
+<link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/ctf.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://n0culus.github.io/en/ctf.html">
+<meta property="og:title" content="CTF &amp; cybersecurity · Léo Gauthier">
+<meta property="og:description" content="Competitions, HackTheBox, writeups and the 8 challenges I designed for « Une nuit pour hacker 2026 ».">
+<meta property="og:image" content="https://n0culus.github.io/img/og-photo.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+</head>
+<body data-page="ctf">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="../img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Home</a></li><li class="dd"><a href="index.html#parcours">Background</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO, Systems &amp; Networks<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor, Secure Digital Solutions Developer<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Master's level, IT Engineering Management, Cybersecurity<small>2025 – 2027 · ongoing</small></a></li><li><a href="entreprise-alternance.html">Work-study — Absys Informatique<small>2022 – present</small></a></li></ul></li><li><a href="index.html#projets">Projects</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="../documentation.html">Resources</a><ul class="dd-menu"><li><a href="../documentation.html" hreflang="fr">Documentation<small>Procedures and deployments · in French</small></a></li><li><a href="../aide-memoire.html" hreflang="fr">Cheat sheets<small>Technical notes · in French</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li><li class="lang"><a href="../ctf.html" hreflang="fr" lang="fr" title="Version française">FR</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <h1>CTF &amp; Cybersecurity</h1>
+    <p>Where theory meets practice: competitions, training machines and the challenges I designed.</p>
+  </div>
+</header>
+
+<section class="sub" id="participations">
+  <div class="wrap">
+    <h2>On-site CTFs</h2>
+    <div class="events">
+      <div class="event">
+        <span class="ev-date">11 April 2026</span>
+        <div class="ev-body"><b>Hack'in</b><span>Ynov Campus, Aix-en-Provence · 9:30 am – 9 pm</span></div>
+        <span class="ev-role">Participant</span>
+      </div>
+      <div class="event">
+        <span class="ev-date">27 March 2026</span>
+        <div class="ev-body"><b>Une nuit pour hacker</b><span>CCI Vaucluse Campus, Avignon · 6:30 pm – 2 am</span></div>
+        <span class="ev-role orga">Organizer</span>
+      </div>
+      <div class="event">
+        <span class="ev-date">30 August 2025</span>
+        <div class="ev-body"><b>Barbhack</b><span>Palais des congrès, Toulon · 10 pm – 5:30 am</span><span class="ev-note">+ talks during the day before the CTF</span></div>
+        <span class="ev-role">Participant</span>
+      </div>
+      <div class="event">
+        <span class="ev-date">28 March 2025</span>
+        <div class="ev-body"><b>Une nuit pour hacker</b><span>CCI Vaucluse Campus, Avignon · 6:30 pm – 2 am</span></div>
+        <span class="ev-role">Participant</span>
+      </div>
+      <div class="event">
+        <span class="ev-date">30 March 2024</span>
+        <div class="ev-body"><b>Une nuit pour hacker</b><span>CCI Vaucluse Campus, Avignon · 6:30 pm – 2 am</span></div>
+        <span class="ev-role">Participant</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="htb">
+  <div class="wrap">
+    <h2>HackTheBox &amp; labs</h2>
+    <div class="panel">
+      <p>I train on HackTheBox to practice enumeration, exploitation and privilege escalation. Retired machines only, whose solutions are public.</p>
+      <a class="btn ghost" href="https://profile.hackthebox.com/profile/019e4627-6851-705c-a7b2-af2c647243b7" target="_blank" rel="noopener">View my HackTheBox profile</a>
+    </div>
+    <h3 class="sub-title">Machines solved</h3>
+    <div class="side machines">
+      <div class="row"><b>Forest <small>Windows · Active Directory</small></b><span>AS-REP Roasting, BloodHound path to WriteDacl, DCSync</span></div>
+      <div class="row"><b>Active <small>Windows · Active Directory</small></b><span>Replication share, GPP password, Kerberoasting</span></div>
+      <div class="row"><b>Support <small>Windows · Active Directory</small></b><span>SMB and directory enumeration</span></div>
+      <div class="row"><b>Poison <small>FreeBSD</small></b><span>Apache log poisoning, SSH tunnel to VNC · <a href="../writeup-poison.html" hreflang="fr">writeup (FR)</a></span></div>
+      <div class="row"><b>Nibbles <small>Linux</small></b><span>upload with a tampered Content-Type, sudo abuse</span></div>
+      <div class="row"><b>Vaccine <small>Linux</small></b><span>SQL injection to a shell with sqlmap</span></div>
+      <div class="row"><b>Lame <small>Linux</small></b><span>SMB enumeration, exploit research</span></div>
+      <div class="row"><b>Cap <small>Linux</small></b><span>enumeration and privilege escalation</span></div>
+    </div>
+    <h3 class="sub-title">Labs</h3>
+    <div class="side machines">
+      <div class="row"><b>IoT <small>ESP32-C3</small></b><span>API routes enumerated with ffuf, unauthenticated PUT, rogue MQTT server in Docker, BLE writes without pairing, UART console, flash extraction</span></div>
+      <div class="row"><b>Android <small>UnCrackable 1 and 2</small></b><span>decompiled with jadx, exported activity launched with drozer, native library analyzed in Ghidra, AES decryption</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="organisation">
+  <div class="wrap">
+    <h2>Organizer: « Une nuit pour hacker »</h2>
+    <div class="panel">
+      <p>In 2026, I co-organized a CTF open to more than 150 participants. We designed the challenges and built the infrastructure that hosts them.</p>
+      <div class="facts">
+        <div><b>150+</b><span>participants</span></div>
+        <div><b>130+</b><span>challenges</span></div>
+        <div><b>9</b><span>categories: AD, WiFi, Web, OSINT, Misc, Code Review, SQLi, Cryptography, Reverse</span></div>
+      </div>
+      <p>Everything runs on a Proxmox cluster with Ceph storage, behind a Fortigate. Lesson learned: build the cluster before deploying Ceph, not the other way round.</p>
+      <a class="back" href="formation-manager.html">The project in detail →</a>
+      <a class="back" href="index.html#projets">Back to projects</a>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="challenges">
+  <div class="wrap">
+    <h2>Challenges I designed</h2>
+    <div class="panel">
+      <p>For the 2026 edition of « Une nuit pour hacker », I designed 8 challenges across every category, from easy to hard. Seven can be replayed online: downloadable files, vulnerable services simulated right in the browser and flag validation. Solutions are not published, and challenge texts are in French.</p>
+      <a class="btn primary" href="../challenges.html" hreflang="fr">Enter the arena</a>
+    </div>
+    <div class="chal-grid">
+      <a class="chal-card link" href="../chal-php-bienvenu.html">
+        <div class="chal-head"><span class="cat">SQLi</span><span class="diff">Easy</span></div>
+        <h4>PHP n'est pas le bienvenu</h4>
+        <p>An upload center that rejects PHP files… but not everything else.</p>
+      </a>
+      <a class="chal-card link" href="../chal-connexion-perdue.html">
+        <div class="chal-head"><span class="cat">Misc</span><span class="diff">Easy</span></div>
+        <h4>Connexion perdue…</h4>
+        <p>A Marconi-themed network capture, where the message gets lost in the noise.</p>
+      </a>
+      <a class="chal-card link" href="../chal-meitner.html">
+        <div class="chal-head"><span class="cat">Crypto</span><span class="diff">Medium</span></div>
+        <h4>Le secret nucléaire de Meitner</h4>
+        <p>Two encrypted messages and an innocuous note left by Lise Meitner.</p>
+      </a>
+      <a class="chal-card link" href="../chal-back-to-the-pwnture.html">
+        <div class="chal-head"><span class="cat">Reverse</span><span class="diff">Medium</span></div>
+        <h4>Back to the Pwn-ture</h4>
+        <p>A binary to understand to help Doc Brown travel through time.</p>
+      </a>
+      <a class="chal-card link" href="../chal-labo.html">
+        <div class="chal-head"><span class="cat">Web</span><span class="diff">Medium</span></div>
+        <h4>Fichiers sensibles du labo</h4>
+        <p>A lab's internal portal, dockerized with Flask and MariaDB.</p>
+      </a>
+      <a class="chal-card link" href="../chal-on-cessa-de-compter.html">
+        <div class="chal-head"><span class="cat">OSINT</span><span class="diff">Hard</span></div>
+        <h4>On cessa de compter</h4>
+        <p>A spreadsheet, an archive and a question: multi-step, from fieldwork to audio.</p>
+      </a>
+      <a class="chal-card link" href="../chal-tentacules.html">
+        <div class="chal-head"><span class="cat">Forensics</span><span class="diff">Hard</span></div>
+        <h4>Tentacules révélatrices</h4>
+        <p>The disk image of Doctor Octopus's abandoned lab.</p>
+      </a>
+      <a class="chal-card link" href="../chal-corp-leak.html">
+        <div class="chal-head"><span class="cat">WiFi</span><span class="diff">Hard</span></div>
+        <h4>Corp Leak</h4>
+        <p>Exfiltration over the wireless network: a real WiFi access point was broadcasting in the room.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="methode">
+  <div class="wrap">
+    <h2>My method</h2>
+    <div class="panel">
+      <p>On every machine, I work on method more than tools, as in a real penetration test.</p>
+      <div class="steps">
+        <div><h4>Enumerate</h4><p>Map the services and find the attack surface.</p></div>
+        <div><h4>Exploit</h4><p>Gain a first foothold, then move further into the system.</p></div>
+        <div><h4>Document</h4><p>Make every step reproducible, as in a pentest report.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sub" id="writeup">
+  <div class="wrap">
+    <h2>Writeups</h2>
+    <div class="wu-list">
+      <a class="wu-card" href="../writeup-poison.html" hreflang="fr">
+        <b>Poison</b>
+        <span class="plat">HackTheBox · FreeBSD · Medium · in French</span>
+        <span class="arrow">Read →</span>
+      </a>
+    </div>
+    <p class="wip-note">// Retired machines only. More writeups to come.</p>
+  </div>
+</section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon, France</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>

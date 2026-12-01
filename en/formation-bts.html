@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTS SIO, Systems &amp; Networks</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="BTS SIO, Systems &amp; Networks: projects and documentation.">
+<link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bts.html">
+<link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bts.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="icon" href="../img/favicon.png" type="image/png">
+</head>
+<body data-page="formation">
+<nav>
+  <div class="wrap">
+    <a href="index.html" class="logo"><img class="mk" src="../img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false">☰</button>
+    <ul class="links"><li><a href="index.html">Home</a></li><li class="dd"><a href="index.html#parcours">Background</a><ul class="dd-menu"><li><a href="formation-bts.html" aria-current="page">BTS SIO, Systems &amp; Networks<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor, Secure Digital Solutions Developer<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Master's level, IT Engineering Management, Cybersecurity<small>2025 – 2027 · ongoing</small></a></li><li><a href="entreprise-alternance.html">Work-study — Absys Informatique<small>2022 – present</small></a></li></ul></li><li><a href="index.html#projets">Projects</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="../documentation.html">Resources</a><ul class="dd-menu"><li><a href="../documentation.html" hreflang="fr">Documentation<small>Procedures and deployments · in French</small></a></li><li><a href="../aide-memoire.html" hreflang="fr">Cheat sheets<small>Technical notes · in French</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li><li class="lang"><a href="../formation-bts.html" hreflang="fr" lang="fr" title="Version française">FR</a></li></ul>
+  </div>
+</nav>
+
+<main>
+<header class="page-head">
+  <div class="wrap">
+    <div class="meta">2022 – 2024 · Nextech, Avignon · Work-study at Absys Informatique</div>
+    <h1>BTS SIO, Systems &amp; Networks (SISR)</h1>
+    <p>Two years focused on systems and network administration, on a work-study basis: classes at Nextech, hands-on practice at Absys Informatique. The BTS is a two-year French higher national diploma.</p>
+  </div>
+</header>
+
+<section class="sub"><div class="wrap">
+<h2>Project: multi-site infrastructure</h2>
+<div class="case">
+  <div class="panel">
+    <h3>Context</h3>
+    <p>Design the infrastructure of a company spread over several sites, built for high availability: no critical service may depend on a single machine.</p>
+    <h3>What I built</h3>
+    <ul>
+      <li>All servers virtualized on Proxmox</li>
+      <li>pfSense firewalls in high availability (CARP), sites linked by IPsec VPN</li>
+      <li>Redundant Active Directory</li>
+      <li>GLPI for asset management, Zabbix for monitoring</li>
+      <li>IIS web server in a DMZ behind HAProxy</li>
+      <li>Veeam backups and workstation deployment</li>
+    </ul>
+    <div class="chips"><span>Proxmox</span><span>pfSense</span><span>IPsec</span><span>CARP</span><span>Active Directory</span><span>GLPI</span><span>Zabbix</span><span>HAProxy</span><span>Veeam</span></div>
+  </div>
+  <div class="shot"><img src="../img/bts-schema.webp" alt="Multi-site infrastructure diagram (labels in French)" loading="lazy" onerror="this.remove()"></div>
+</div>
+<p class="ondemand">The full technical report is available on request: <a href="index.html#contact">contact me</a>.</p>
+</div></section>
+
+<section class="sub"><div class="wrap">
+<h2>Related tutorials</h2>
+<div class="side"><a class="row" href="../docs/Comment-installer-Proxmox-VE-7.0-et-creer-sa-premiere-VM-.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Install Proxmox VE and create your first VM</b><span>PDF · FR</span></a><a class="row" href="../docs/Comment-creer-des-VLANs-avec-Proxmox-et-PfSense.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Create VLANs with Proxmox and pfSense</b><span>PDF · FR</span></a><a class="row" href="../docs/Mise-en-place-dun-VPN-client-to-Site-avec-PfSense.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Client-to-site VPN with pfSense</b><span>PDF · FR</span></a><a class="row" href="../docs/Comment-creer-un-domaine-ad.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Create an Active Directory domain</b><span>PDF · FR</span></a><a class="row" href="../docs/RDSxGPOxRedondance.pdf" target="_blank" rel="noopener" hreflang="fr"><b>RDS, GPO and redundancy</b><span>PDF · FR</span></a><a class="row" href="../docs/Installation-pas-a-pas-de-GLPI-10-sur-Debian-11.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Install GLPI 10 on Debian 11</b><span>PDF · FR</span></a><a class="row" href="../docs/Gestion-de-sauvegarde-avec-Proxmox-Backup.pdf" target="_blank" rel="noopener" hreflang="fr"><b>Backups with Proxmox Backup</b><span>PDF · FR</span></a></div>
+<a class="back" href="../documentation.html" hreflang="fr">All documentation (in French) →</a>
+</div></section>
+
+<section class="sub"><div class="wrap"><h2>Skills used</h2>
+<div class="chips"><span>Windows Server</span><span>Linux Debian</span><span>Proxmox</span><span>pfSense</span><span>Active Directory</span><span>GLPI</span><span>Zabbix</span><span>Veeam</span></div>
+<a class="back" href="index.html#parcours" style="margin-top:2rem">← Back to background</a>
+</div></section>
+</main>
+
+<footer>© <span id="y"></span> Léo Gauthier — Avignon, France</footer>
+<script src="../script.js" defer></script>
+</body>
+</html>
