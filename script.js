@@ -6,25 +6,6 @@ document.getElementById('y').textContent=new Date().getFullYear();
 
 const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-/* Projets : chaque card renvoie vers la page de formation concernée */
-const projects=[
- {t:"CTF « Une nuit pour hacker »",d:"2026",s:"Co-organisation d'un CTF de plus de 150 participants et 130+ challenges : Active Directory, WiFi et Web.",
-  tags:["Proxmox","Fortigate","Active Directory","WiFi","Web"],link:"formation-manager.html"},
- {t:"Mémoire technique",d:"2025 – 2026",s:"Dans quelle mesure les entreprises peuvent-elles reprendre le contrôle de leurs données ?",
-  tags:["Souveraineté numérique","RGPD","Cloud souverain"],link:"formation-manager.html"},
- {t:"Projet ITWay",d:"2025",s:"Infrastructure entièrement dockerisée avec pare-feu, VLANs, DNS et messagerie, menée en SCRUM.",
-  tags:["Docker","Stormshield","Bind9","Postfix/Dovecot","Ansible","GNS3"],link:"formation-bachelor.html"},
- {t:"Infrastructure BTS multi-sites",d:"2024",s:"Infrastructure multi-sites redondante : VPN, annuaire, supervision, sauvegarde et DMZ.",
-  tags:["Proxmox","pfSense","Active Directory","GLPI","Zabbix","HAProxy","Veeam"],link:"formation-bts.html"}
-];
-const tag=a=>a.map(x=>`<span>${x}</span>`).join('');
-const grid=document.getElementById('grid');
-if(grid)projects.forEach(p=>{
-  const a=document.createElement('a');a.className='card';a.href=p.link;
-  a.innerHTML=`<span class="date">${p.d}</span><h3>${p.t}</h3><p>${p.s}</p><div class="chips">${tag(p.tags)}</div><span class="more">En savoir plus →</span>`;
-  grid.appendChild(a);
-});
-
 /* Nav active */
 const secs=[...document.querySelectorAll('header[id],section[id]')],navA=[...document.querySelectorAll('.links a')];
 const so=new IntersectionObserver(es=>es.forEach(e=>{

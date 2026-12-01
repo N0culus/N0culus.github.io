@@ -475,3 +475,31 @@ code{font-family:var(--mono);font-size:.88em;background:var(--bg);padding:.05rem
 .simb-url{min-width:0}
 .simb-url span{overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;max-width:65%}
 @media(max-width:600px){.simb-bar .dots{display:none}.simb-url{flex-basis:100%;order:3}.simb iframe{height:460px}}
+
+/* Accueil v2 (déc. 2026) : chiffres dans le hero, arène, preuves de compétences */
+#hero .stats{grid-template-columns:repeat(4,1fr);margin-top:2.5rem}
+.fiche div.hl dt{color:var(--accent)}
+.fiche sup,.info sup{font-size:.65em;line-height:0}
+.more-proj{margin-top:1.6rem;font-family:var(--mono);font-size:.8rem;color:var(--muted)}
+.more-proj a{color:var(--ink);border-bottom:1px solid var(--line)}
+.more-proj a:hover{color:var(--accent);border-color:var(--accent)}
+.arena-intro{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem}
+.arena-intro p{max-width:62ch;color:var(--soft);font-size:1.05rem}
+.group > div{display:grid;gap:.5rem}
+.proof{font-family:var(--mono);font-size:.72rem;color:var(--muted)}
+.proof a{color:var(--ink);border-bottom:1px solid var(--line)}
+.proof a:hover{color:var(--accent);border-color:var(--accent)}
+.reply{font-family:var(--mono);font-size:.75rem;color:var(--muted);padding:1rem .2rem 0}
+@media(max-width:860px){#hero .stats{grid-template-columns:repeat(2,1fr)}#hero .stat:nth-child(3){border-left:0;padding-left:0}}
+@media(max-width:720px){#hero .stat:nth-child(2){border-top:0}}
+.arch-title{margin-top:3.5rem;font-size:clamp(1.3rem,2.6vw,1.6rem);flex-wrap:wrap}
+.arch-title small{font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.05em;color:var(--muted);text-transform:uppercase;font-stretch:100%}
+.arch-title[hidden],.docs[hidden]{display:none}
+.machines .row{align-items:baseline;flex-wrap:wrap}
+.machines .row:hover{background:none;padding-left:.2rem}
+.machines .row b{min-width:15rem}
+.machines .row b small{display:block;font-family:var(--mono);font-size:.7rem;font-weight:400;color:var(--muted)}
+.machines .row span{flex:1;min-width:14rem;text-align:right;font-size:.8rem;color:var(--soft)}
+.machines .row span a{border-bottom:1px solid var(--accent)}
+@media(max-width:720px){.machines .row span{text-align:left}}
+.about p.alias{font-family:var(--mono);font-size:.85rem;color:var(--muted);border-left:2px solid var(--accent);padding-left:.8rem}

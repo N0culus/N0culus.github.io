@@ -4,20 +4,27 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CTF &amp; Cybersécurité</title>
-<meta name="description" content="CTF, HackTheBox, préparation OSCP et writeups de Léo Gauthier.">
+<meta name="description" content="CTF, HackTheBox, challenges conçus et writeups de Léo Gauthier.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://n0culus.github.io/ctf.html">
+<meta property="og:title" content="CTF &amp; cybersécurité · Léo Gauthier">
+<meta property="og:description" content="Compétitions, HackTheBox, writeups et les 8 challenges que j'ai conçus pour « Une nuit pour hacker 2026 ».">
+<meta property="og:image" content="https://n0culus.github.io/img/og-photo.jpg">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
 <meta name="robots" content="noindex, nofollow">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="icon" href="img/photo.png" type="image/png">
+<link rel="icon" href="img/favicon.png" type="image/png">
 </head>
 <body data-page="ctf">
 <nav>
   <div class="wrap">
-    <a href="index.html" class="logo"><img class="mk" src="img/photo.png" alt="Léo Gauthier">Léo Gauthier</a>
+    <a href="index.html" class="logo"><img class="mk" src="img/photo-96.webp" alt="Léo Gauthier">Léo Gauthier</a>
     <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
-    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li><a href="documentation.html">Documentation</a></li><li><a href="aide-memoire.html">Mémo</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+    <ul class="links"><li><a href="index.html">Accueil</a></li><li class="dd"><a href="index.html#parcours">Parcours</a><ul class="dd-menu"><li><a href="formation-bts.html">BTS SIO option SISR<small>2022 – 2024</small></a></li><li><a href="formation-bachelor.html">Bachelor Développeur Solutions Numériques Sécurisées<small>2024 – 2025</small></a></li><li><a href="formation-manager.html">Manager en Ingénierie Informatique, Cybersécurité<small>2025 – 2027 · en cours</small></a></li><li><a href="entreprise-alternance.html">Alternance — Absys Informatique<small>2022 – présent</small></a></li></ul></li><li><a href="index.html#projets">Projets</a></li><li><a href="ctf.html">CTF</a></li><li class="dd"><a href="documentation.html">Ressources</a><ul class="dd-menu"><li><a href="documentation.html">Documentation<small>Procédures et déploiements</small></a></li><li><a href="aide-memoire.html">Aide-mémoire<small>Fiches techniques</small></a></li></ul></li><li><a href="index.html#contact">Contact</a></li></ul>
   </div>
 </nav>
 
@@ -25,7 +32,7 @@
 <header class="page-head">
   <div class="wrap">
     <h1>CTF &amp; Cybersécurité</h1>
-    <p>Là où la théorie devient pratique : compétitions, machines d'entraînement et préparation de la certification OSCP.</p>
+    <p>Là où la théorie devient pratique : compétitions, machines d'entraînement et challenges que j'ai conçus.</p>
   </div>
 </header>
 
@@ -64,11 +71,26 @@
 
 <section class="sub" id="htb">
   <div class="wrap">
-    <h2>HackTheBox</h2>
+    <h2>HackTheBox &amp; travaux pratiques</h2>
     <div class="panel">
-      <p>Je m'entraîne régulièrement sur HackTheBox pour pratiquer l'énumération, l'exploitation et l'élévation de privilèges.</p>
-      <!-- Remplacer par ton profil public HackTheBox. Tu peux aussi ajouter ici une capture d'écran de ton profil. -->
+      <p>Je m'entraîne sur HackTheBox pour pratiquer l'énumération, l'exploitation et l'élévation de privilèges. Uniquement des machines retirées, dont les solutions sont publiques.</p>
       <a class="btn ghost" href="https://profile.hackthebox.com/profile/019e4627-6851-705c-a7b2-af2c647243b7" target="_blank" rel="noopener">Voir mon profil HackTheBox</a>
+    </div>
+    <h3 class="sub-title">Machines résolues</h3>
+    <div class="side machines">
+      <div class="row"><b>Forest <small>Windows · Active Directory</small></b><span>AS-REP Roasting, chemin BloodHound vers WriteDacl, DCSync</span></div>
+      <div class="row"><b>Active <small>Windows · Active Directory</small></b><span>partage Replication, mot de passe GPP, Kerberoasting</span></div>
+      <div class="row"><b>Support <small>Windows · Active Directory</small></b><span>énumération SMB et annuaire</span></div>
+      <div class="row"><b>Poison <small>FreeBSD</small></b><span>empoisonnement du journal Apache, tunnel SSH vers VNC · <a href="writeup-poison.html">writeup</a></span></div>
+      <div class="row"><b>Nibbles <small>Linux</small></b><span>upload avec Content-Type modifié, abus de sudo</span></div>
+      <div class="row"><b>Vaccine <small>Linux</small></b><span>injection SQL jusqu'au shell avec sqlmap</span></div>
+      <div class="row"><b>Lame <small>Linux</small></b><span>énumération SMB, recherche d'exploits</span></div>
+      <div class="row"><b>Cap <small>Linux</small></b><span>énumération et élévation de privilèges</span></div>
+    </div>
+    <h3 class="sub-title">Travaux pratiques</h3>
+    <div class="side machines">
+      <div class="row"><b>IoT <small>ESP32-C3</small></b><span>routes d'API énumérées avec ffuf, PUT non authentifié, faux serveur MQTT sous Docker, écriture BLE sans appairage, console UART, extraction de la flash</span></div>
+      <div class="row"><b>Android <small>UnCrackable 1 et 2</small></b><span>décompilation avec jadx, activité exportée lancée avec drozer, bibliothèque native analysée dans Ghidra, déchiffrement AES</span></div>
     </div>
   </div>
 </section>
@@ -142,11 +164,11 @@
   </div>
 </section>
 
-<section class="sub" id="oscp">
+<section class="sub" id="methode">
   <div class="wrap">
-    <h2>Préparation OSCP</h2>
+    <h2>Ma méthode</h2>
     <div class="panel">
-      <p>Je prépare la certification OSCP (en cours). Elle demande une méthode rigoureuse plus que des outils : c'est ce que je travaille à chaque machine.</p>
+      <p>Sur chaque machine, je travaille la méthode plus que les outils, comme pour un vrai test d'intrusion.</p>
       <div class="steps">
         <div><h4>Énumérer</h4><p>Cartographier les services et repérer la surface d'attaque.</p></div>
         <div><h4>Exploiter</h4><p>Obtenir un premier accès, puis progresser dans le système.</p></div>

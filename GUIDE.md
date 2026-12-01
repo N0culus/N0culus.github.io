@@ -25,8 +25,8 @@ Comment fonctionne mon portfolio et comment le modifier avec GitHub.
 | `aide-memoire.html` + `memo-*.html` | Index des fiches mémo + les fiches |
 | `writeup-*.html`, `vps-*.html` | Write-ups HTB et docs VPS |
 | `style.css` | **Tout le design** (couleurs, polices, mise en page) |
-| `script.js` | Menu mobile, projets de l'accueil, zoom des images |
-| `img/` | Photos, logos, vignettes (`img/photo.png` = ma photo) |
+| `script.js` | Menu mobile, compteurs, frise, formulaire, zoom des images |
+| `img/` | Photos, logos, vignettes (`img/photo.webp` = ma photo, `photo-96.webp` = logo de la nav, `favicon.png`, `og-photo.jpg` = aperçu des liens partagés) |
 | `docs/` | Fichiers à télécharger (CV en PDF) |
 
 ---
@@ -75,9 +75,9 @@ python3 -m http.server 8000
 ## 5. Modifs courantes : où toucher ?
 
 - **Changer un texte** → ouvrir la page `.html` concernée, modifier le texte entre les balises.
-- **Changer ma photo** → remplacer le fichier `img/photo.png` (garder le même nom).
+- **Changer ma photo** → régénérer `img/photo.webp`, `img/photo-96.webp`, `img/favicon.png` et `img/og-photo.jpg` (mêmes noms). Préférer le WebP pour les images (5 à 10 fois plus léger que le PNG).
 - **Changer une couleur / police** → dans `style.css`, tout en haut, bloc `:root { ... }` (les `--...`).
-- **Ajouter un projet (accueil)** → dans `script.js`, tableau `projects`.
+- **Ajouter un projet (accueil)** → dans `index.html`, section `#projets` : copier un bloc `<a class="card" …>`. Les projets en entreprise vont sur `entreprise-alternance.html`.
 - **Ajouter une doc** → ajouter une ligne `<a class="doc" ...>` dans `documentation.html`.
 - **Ajouter une fiche mémo** → copier un `memo-*.html` existant, et l'ajouter dans `aide-memoire.html`.
 
