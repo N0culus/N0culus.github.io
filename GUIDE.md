@@ -26,6 +26,8 @@ Comment fonctionne mon portfolio et comment le modifier avec GitHub.
 | `writeup-*.html`, `vps-*.html` | Write-ups HTB et docs VPS |
 | `style.css` | **Tout le design** (couleurs, polices, mise en page) |
 | `en/` | Version anglaise de 6 pages (accueil, alternance, BTS, Bachelor, Manager, CTF) |
+| `fonts/` | Polices hébergées sur le site (Archivo, IBM Plex Mono, Orbitron) + leurs licences OFL. Déclarées en haut de `style.css` |
+| `mentions-legales.html`, `en/legal.html` | Mentions légales et politique de confidentialité (lien dans le footer de toutes les pages) |
 | `script.js` | Menu mobile, compteurs, frise, formulaire, zoom des images |
 | `img/` | Photos, logos, vignettes (`img/photo.webp` = ma photo, `photo-96.webp` = logo de la nav, `favicon.png`, `og-photo.jpg` = aperçu des liens partagés) |
 | `docs/` | Fichiers à télécharger (`CV_leo_GAUTHIER.pdf` en français, `CV_anglais_portfolio.pdf` en anglais pour `en/`) |
@@ -102,6 +104,8 @@ python3 -m http.server 8000
 - Chaque titre de page contient « Léo Gauthier » : je garde ce principe pour les nouvelles pages.
 - L'accueil (FR et EN) contient un bloc `application/ld+json` qui décrit qui je suis à Google (nom, poste, liens LinkedIn/GitHub/HTB). À mettre à jour si je change de poste.
 - Suivi : Google Search Console (positions, pages indexées, erreurs).
+- **Nouvelle page** : mettre le lien « Mentions légales & confidentialité » dans son footer (copier celui d'une page existante), et **pas** de lien vers Google Fonts (les polices sont chargées par `style.css`).
+- **Messages du formulaire** : je les supprime de Formspree et de ma boîte mail **au plus tard 12 mois** après le dernier échange (c'est ce qu'annonce la page de confidentialité).
 
 ## 8. Règles d'or
 

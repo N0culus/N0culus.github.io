@@ -256,4 +256,20 @@
     <lastmod>2026-12-01</lastmod>
     <priority>0.5</priority>
   </url>
+  <url>
+    <loc>https://n0culus.github.io/mentions-legales.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/mentions-legales.html"/>
+    <priority>0.2</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/legal.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/mentions-legales.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/legal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/mentions-legales.html"/>
+    <priority>0.2</priority>
+  </url>
 </urlset>
