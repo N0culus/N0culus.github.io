@@ -240,7 +240,8 @@ body[data-page="formation"] main .wrap{max-width:1360px;padding:0 1rem}
 .dd-menu::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu{opacity:1;visibility:visible;transform:none}
 .dd-menu a{display:block;padding:.6rem .8rem;border:0;color:var(--ink);font-size:.9rem;line-height:1.35}
-.dd-menu a:hover,.dd-menu a[aria-current]{background:var(--ink);color:var(--bg)}
+.dd-menu a:hover{background:var(--ink);color:var(--bg)}
+.dd-menu a[aria-current]{font-weight:700;box-shadow:inset 3px 0 0 var(--accent)}
 .dd-menu small{display:block;font-family:var(--mono);font-size:.7rem;color:var(--muted)}
 .dd-menu a:hover small{color:#a9a69d}
 @media(max-width:720px){
@@ -377,8 +378,8 @@ code{font-family:var(--mono);font-size:.88em;background:var(--bg);padding:.05rem
 .arena-top{display:grid;grid-template-columns:1fr 1.25fr;gap:1.2rem}
 .arena-top .facts{margin:0 0 1.2rem}
 .arena-top .facts small{font-size:1rem;font-weight:600;color:var(--muted)}
-.bar{height:.55rem;background:var(--bg);border:1px solid var(--ink);margin-bottom:1.3rem}
-.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .6s}
+.progress{height:.55rem;background:var(--bg);border:1px solid var(--ink);margin-bottom:1.3rem}
+.progress i{display:block;height:100%;width:0;background:var(--accent);transition:width .6s}
 .reset.armed{background:var(--accent);border-color:var(--accent);color:#fff}
 .rules h3{font-size:1.1rem;margin-bottom:.7rem}
 .rules ul{margin-left:1.1rem;color:var(--soft);display:grid;gap:.45rem;font-size:.95rem}
