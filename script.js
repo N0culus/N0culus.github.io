@@ -53,7 +53,7 @@ if(f)f.addEventListener('submit',async e=>{
     const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
     if(!r.ok)throw 0;
     f.reset();st.className='status ok';st.textContent=EN?'Message sent, thank you. I will get back to you soon.':'Message envoyé, merci. Je vous répondrai rapidement.';
-  }catch{st.className='status err';st.textContent=EN?'Sending failed. Please email me directly.':"L'envoi a échoué. Écrivez-moi directement par email."}
+  }catch{st.className='status err';st.textContent=EN?'Sending failed. Please reach me on LinkedIn.':"L'envoi a échoué. Écrivez-moi sur LinkedIn."}
 });
 
 /* Zoom sur les captures (.shot) : clic pour agrandir, clic pour réduire */
