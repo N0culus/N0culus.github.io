@@ -555,7 +555,6 @@ code{font-family:var(--mono);font-size:.88em;background:var(--bg);padding:.05rem
 .machines .row span{flex:1;min-width:14rem;text-align:right;font-size:.8rem;color:var(--soft)}
 .machines .row span a{border-bottom:1px solid var(--accent)}
 @media(max-width:720px){.machines .row span{text-align:left}}
-.about p.alias{font-family:var(--mono);font-size:.85rem;color:var(--muted);border-left:2px solid var(--accent);padding-left:.8rem}
 /* Bascule de langue FR / EN */
 .links .lang a{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;color:var(--ink);border:1px solid var(--ink);padding:.15rem .45rem}
 .links .lang a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
