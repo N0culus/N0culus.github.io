@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://n0culus.github.io/aide-memoire.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-back-to-the-pwnture.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-connexion-perdue.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-corp-leak.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-labo.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-meitner.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-on-cessa-de-compter.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-php-bienvenu.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/chal-tentacules.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/challenges.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/ctf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/ctf.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/ctf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/ctf.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/documentation.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/ctf.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/ctf.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/ctf.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/ctf.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/entreprise-alternance.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/entreprise-alternance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/entreprise-alternance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/entreprise-alternance.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/formation-bachelor.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bachelor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bachelor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-bachelor.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/formation-bts.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-bts.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/formation-manager.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-manager.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/en/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/"/>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/entreprise-alternance.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/entreprise-alternance.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/entreprise-alternance.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/entreprise-alternance.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/formation-bachelor.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bachelor.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bachelor.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-bachelor.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/formation-bts.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-bts.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-bts.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-bts.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/formation-manager.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/formation-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/formation-manager.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/formation-manager.html"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://n0culus.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://n0culus.github.io/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://n0culus.github.io/"/>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-app-desktop.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-arch-linux.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-ceph-ha.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-commandes-utiles.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-init-proxmox.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-pc-dans-gns3.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-proxmox-kvm-gns3.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-tailscale.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-vlans-opnsense.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-wipe-disk.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/memo-zsh.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-collabora.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-docker.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-initialisation.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-mailcow.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-nextcloud.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-sauvegarde-externe.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-sauvegarde.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-securite.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/vps-talk.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://n0culus.github.io/writeup-poison.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <priority>0.5</priority>
+  </url>
+</urlset>

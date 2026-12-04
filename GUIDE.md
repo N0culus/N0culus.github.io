@@ -95,7 +95,15 @@ python3 -m http.server 8000
 - ⚠️ **Quand je modifie une de ces 6 pages en français, je reporte la modif dans sa version anglaise** (sinon les deux versions divergent).
 - Le formulaire de contact affiche ses messages en anglais tout seul sur les pages `lang="en"` (géré dans `script.js`).
 
-## 7. Règles d'or
+## 7. Référencement Google
+
+- Le site est **indexable** : plus de `noindex` (sauf la page 404). `robots.txt` autorise tout, sauf les CV (`/docs/CV_…`, pour ne pas exposer mes coordonnées dans Google).
+- `sitemap.xml` liste toutes les pages. **Quand j'ajoute une page**, j'ajoute un bloc `<url>` dans `sitemap.xml` et une balise `<link rel="canonical" href="https://n0culus.github.io/ma-page.html">` dans son `<head>`.
+- Chaque titre de page contient « Léo Gauthier » : je garde ce principe pour les nouvelles pages.
+- L'accueil (FR et EN) contient un bloc `application/ld+json` qui décrit qui je suis à Google (nom, poste, liens LinkedIn/GitHub/HTB). À mettre à jour si je change de poste.
+- Suivi : Google Search Console (positions, pages indexées, erreurs).
+
+## 8. Règles d'or
 
 1. **Un commit = une idée**, avec un message clair (ex. `"Mise à jour page CTF"`).
 2. **Pull avant de commencer** si je bosse sur 2 ordis, pour éviter les conflits.
@@ -105,7 +113,7 @@ python3 -m http.server 8000
 
 ---
 
-## 8. Rattraper une erreur
+## 9. Rattraper une erreur
 
 ```bash
 # annuler mes modifs d'un fichier AVANT de commit
@@ -122,7 +130,7 @@ git log --oneline
 
 ---
 
-## 9. Sauvegarde automatique du site
+## 10. Sauvegarde automatique du site
 
 Le site est déjà présent à 3 endroits : **mon PC**, **GitHub** et **le site en ligne**. En plus, une sauvegarde complète part **automatiquement sur mon Google Drive**.
 
@@ -149,7 +157,7 @@ git clone ~/GoogleDrive/Sauvegardes-site-portfolio/portfolio-AAAA-MM-JJ.bundle s
 
 ---
 
-## 10. Aide-mémoire express
+## 11. Aide-mémoire express
 
 ```bash
 git pull                     # récupérer la dernière version

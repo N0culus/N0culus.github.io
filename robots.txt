@@ -1,2 +1,6 @@
 User-agent: *
-Disallow: /
+Allow: /
+# CV : coordonnées personnelles, téléchargeables depuis le site mais pas dans les résultats de recherche
+Disallow: /docs/CV_
+
+Sitemap: https://n0culus.github.io/sitemap.xml

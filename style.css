@@ -507,3 +507,4 @@ code{font-family:var(--mono);font-size:.88em;background:var(--bg);padding:.05rem
 .links .lang a{font-family:var(--mono);font-size:.75rem;letter-spacing:.06em;color:var(--ink);border:1px solid var(--ink);padding:.15rem .45rem}
 .links .lang a:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 @media(max-width:720px){.links .lang a{border:0;border-top:1px solid var(--line);padding:.9rem 1.25rem}}
+img.photo{display:block;height:auto;object-fit:cover;object-position:center}
