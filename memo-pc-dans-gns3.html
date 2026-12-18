@@ -26,21 +26,21 @@
   </div>
 </header>
 <section class="sub"><div class="wrap wu">
-<h3>Sur ton poste physique :</h3>
+<h3>Sur le poste physique :</h3>
 <h3>Créer une vraie interface TAP isolée</h3>
 <pre><code class="language-bash">sudo ip tuntap add tap0 mode tap
 sudo ip link set tap0 up
 </code></pre>
 <hr />
-<h3>Lui attribuer une IP dans ton LAN</h3>
+<h3>Lui attribuer une IP dans le LAN</h3>
 <pre><code class="language-bash">sudo ip addr add 192.168.1.50/24 dev tap0
 </code></pre>
-<p>Assure-toi que 192.168.1.50 n’est pas déjà utilisée.</p>
+<p>Vérifier que 192.168.1.50 n’est pas déjà utilisée.</p>
 <hr />
 <h3>Dans GNS3</h3>
 <h3>Attribuer la carte dans le LAN de GNS3</h3>
 <p>Créer un device cloud</p>
-<p>Clique droit &gt; Configure.
+<p>Clic droit &gt; Configure.
 Aller à l'onglet TAP interfaces.
 Ajouter l'interface tap0.
 Puis valider.</p>
@@ -54,12 +54,12 @@ sudo ip route add 192.168.1.0/24 via 192.168.10.254 dev tap0
 sudo ip route add 192.168.20.0/24 via 192.168.10.254 dev tap0
 sudo ip route add 192.168.30.0/24 via 192.168.10.254 dev tap0
 </code></pre>
-<p>Configurer des route pour l'accès aux autres VLANs depuis notre machine :</p>
+<p>Configurer des routes pour accéder aux autres VLANs depuis le poste :</p>
 <pre><code class="language-bash">sudo ip route add 192.168.1.0/24 via 192.168.10.254 dev tap0
 sudo ip route add 192.168.20.0/24 via 192.168.10.254 dev tap0
 sudo ip route add 192.168.30.0/24 via 192.168.10.254 dev tap0
 </code></pre>
-<p>Mettre des routes prioritaire :</p>
+<p>Rendre les routes prioritaires :</p>
 <pre><code class="language-bash">sudo ip route add default via 192.168.10.254 dev tap0 metric 200
 </code></pre>
 <pre><code># Avec la virtual IP

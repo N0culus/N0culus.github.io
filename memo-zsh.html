@@ -26,13 +26,13 @@
   </div>
 </header>
 <section class="sub"><div class="wrap wu">
-<p>Voici un setup complet et prêt à coller. Je vais te donner les commandes d'installation <strong>puis</strong> le bloc <code>.zshrc</code> final.</p>
+<p>Configuration complète et prête à coller : les commandes d'installation, <strong>puis</strong> le bloc <code>.zshrc</code> final.</p>
 <hr />
-<h3>1. Installe Oh My Zsh (si pas encore fait)</h3>
+<h3>1. Installer Oh My Zsh (si ce n’est pas déjà fait)</h3>
 <pre><code class="language-bash">sh -c &quot;$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)&quot;
 </code></pre>
 <hr />
-<h3>2. Installe les plugins externes</h3>
+<h3>2. Installer les plugins externes</h3>
 <pre><code class="language-bash"># Autocomplétion basée sur l'historique (indispensable)
 git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions
 
@@ -49,8 +49,8 @@ sudo apt install fzf -y
 curl -sS https://raw.githubusercontent.com/ajeetdsouza/zoxide/main/install.sh | bash
 </code></pre>
 <hr />
-<h3>3. Bloc à coller dans ton <code>~/.zshrc</code></h3>
-<p>Ouvre le fichier avec <code>nano ~/.zshrc</code>, <strong>remplace</strong> la ligne <code>plugins=(git)</code> existante et <strong>ajoute</strong> le bloc de config à la fin :</p>
+<h3>3. Bloc à coller dans <code>~/.zshrc</code></h3>
+<p>Ouvrir le fichier avec <code>nano ~/.zshrc</code>, <strong>remplacer</strong> la ligne <code>plugins=(git)</code> existante et <strong>ajouter</strong> le bloc de configuration à la fin :</p>
 <pre><code class="language-bash"># Plugin Manager ───────────────────────────────────────────────────────────
 export ZSH=&quot;$HOME/.oh-my-zsh&quot;
 ZSH_THEME=&quot;robbyrussell&quot;  # Change ici pour un autre thème
@@ -99,7 +99,7 @@ setopt HIST_IGNORE_DUPS       # Pas de doublons
 setopt HIST_IGNORE_SPACE      # Commandes précédées d'un espace non sauvegardées
 setopt SHARE_HISTORY          # Partage l'historique entre les terminaux ouverts
 </code></pre>
-<p>Ensuite applique les changements :</p>
+<p>Appliquer ensuite les changements :</p>
 <pre><code class="language-bash">source ~/.zshrc
 </code></pre>
 <hr />
@@ -114,23 +114,23 @@ setopt SHARE_HISTORY          # Partage l'historique entre les terminaux ouverts
 <tbody>
 <tr>
 <td><code>→</code> ou <code>Ctrl+Espace</code></td>
-<td>Accepte la suggestion de l'historique</td>
+<td>Accepter la suggestion de l'historique</td>
 </tr>
 <tr>
 <td><code>Ctrl+R</code></td>
-<td>Recherche floue dans tout l'historique (via fzf)</td>
+<td>Rechercher dans tout l'historique (recherche floue via fzf)</td>
 </tr>
 <tr>
 <td><code>z monprojet</code></td>
-<td>Saute dans le dossier <code>monprojet</code> peu importe où tu es</td>
+<td>Aller dans le dossier <code>monprojet</code> depuis n’importe où</td>
 </tr>
 <tr>
 <td>Double <code>Echap</code></td>
-<td>Ajoute <code>sudo</code> devant la commande en cours</td>
+<td>Ajouter <code>sudo</code> devant la commande en cours</td>
 </tr>
 <tr>
 <td><code>extract fichier.zip</code></td>
-<td>Décompresse n'importe quel format automatiquement</td>
+<td>Décompresser n'importe quel format automatiquement</td>
 </tr>
 <tr>
 <td><code>hsi motclé</code></td>

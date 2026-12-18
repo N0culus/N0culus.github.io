@@ -30,14 +30,14 @@
 <p>✅ Pas besoin de connaître les noms :</p>
 <pre><code class="language-bash">vgchange -an
 </code></pre>
-<p>👉 Ça désactive <strong>tous les volumes LVM non système</strong><br />
+<p>👉 Désactive <strong>tous les volumes LVM non système</strong><br />
 (<code>pve</code> reste actif car utilisé).</p>
 <hr />
 <h1>ÉTAPE 3 — Supprimer TOUS les VG Ceph</h1>
-<p>⚠️ <strong>NE SUPPRIME PAS <code>pve</code></strong></p>
+<p>⚠️ <strong>NE PAS SUPPRIMER <code>pve</code></strong></p>
 <pre><code class="language-bash">vgremove -y $(vgs --noheadings -o vg_name | grep ceph)
 </code></pre>
-<p>✅ Ça supprime <strong>uniquement les VG Ceph</strong></p>
+<p>✅ Supprime <strong>uniquement les VG Ceph</strong></p>
 <hr />
 <h1>ÉTAPE 4 — Supprimer les Physical Volumes</h1>
 <pre><code class="language-bash">pvremove -y /dev/sdb

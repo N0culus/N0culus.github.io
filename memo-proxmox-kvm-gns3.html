@@ -37,13 +37,13 @@
 </ul>
 <hr />
 <h3><strong>✅ Étape 1 : Vérifications sur la machine hôte (Ubuntu)</strong></h3>
-<p>Avant de configurer GNS3, assurez-vous que <strong>l'hôte Ubuntu supporte KVM et la virtualisation imbriquée</strong>.</p>
+<p>Avant de configurer GNS3, vérifier que <strong>l'hôte Ubuntu supporte KVM et la virtualisation imbriquée</strong>.</p>
 <h3><strong>1. Vérifier que la virtualisation est activée dans le BIOS</strong></h3>
 <pre><code class="language-bash">egrep -c '(vmx|svm)' /proc/cpuinfo
 </code></pre>
 <ul>
 <li><strong>Résultat attendu</strong> : <code>≥1</code> (ex: <code>4</code> pour un CPU 4 cœurs avec VT-x).
-  <em>(Si <code>0</code>, activez </em><em>VT-x/AMD-V</em><em> dans le BIOS et redémarrez.)</em></li>
+  <em>(Si <code>0</code>, activer </em><em>VT-x/AMD-V</em><em> dans le BIOS et redémarrer.)</em></li>
 </ul>
 <h3><strong>2. Vérifier que les modules KVM sont chargés</strong></h3>
 <pre><code class="language-bash">lsmod | grep kvm
@@ -52,7 +52,7 @@
 <li><strong>Résultat attendu</strong> :</li>
 <li>Pour <strong>Intel</strong> : <code>kvm_intel</code> doit apparaître.</li>
 <li>Pour <strong>AMD</strong> : <code>kvm_amd</code> doit apparaître.</li>
-<li><strong>Si absent</strong>, chargez le module manuellement :
+<li><strong>Si absent</strong>, charger le module manuellement :
   <code>bash
   sudo modprobe kvm_intel  # Intel
   # ou
@@ -90,17 +90,17 @@ cat /sys/module/kvm_amd/parameters/nested  # Doit afficher &quot;1&quot;
 <strong>Il faut forcer GNS3 à activer KVM et à exposer les extensions de virtualisation (<code>vmx</code>/<code>svm</code>) à la VM Proxmox.</strong></p>
 <h3><strong>1. Modifier les paramètres QEMU de la VM Proxmox dans GNS3</strong></h3>
 <ol>
-<li><strong>Ouvrez GNS3</strong> et démarrez votre projet.</li>
-<li><strong>Faites un clic droit sur la VM Proxmox</strong> → <strong>Configure</strong>.</li>
-<li>Allez dans l'onglet <strong>Advanced</strong>.</li>
-<li>Dans le champ <strong>Options</strong>, ajoutez :
+<li><strong>Ouvrir GNS3</strong> et démarrer le projet.</li>
+<li><strong>Clic droit sur la VM Proxmox</strong> → <strong>Configure</strong>.</li>
+<li>Aller dans l'onglet <strong>Advanced</strong>.</li>
+<li>Dans le champ <strong>Options</strong>, ajouter :
    <code>-enable-kvm -cpu host,+vmx</code>
-   <em>(Remplacez <code>+vmx</code> par <code>+svm</code> si vous avez un CPU AMD.)</em></li>
-<li><strong>Appliquez</strong> et redémarrez la VM.</li>
+   <em>(Remplacer <code>+vmx</code> par <code>+svm</code> pour un CPU AMD.)</em></li>
+<li><strong>Appliquer</strong> et redémarrer la VM.</li>
 </ol>
 <hr />
 <h3><strong>🐧 Étape 3 : Vérifications et commandes dans Proxmox</strong></h3>
-<p>Une fois la VM Proxmox démarrée, connectez-vous en <strong>SSH</strong> (ou via la console GNS3) et exécutez ces commandes pour confirmer que <strong>KVM est bien détecté</strong>.</p>
+<p>Une fois la VM Proxmox démarrée, se connecter en <strong>SSH</strong> (ou via la console GNS3) et exécuter ces commandes pour confirmer que <strong>KVM est bien détecté</strong>.</p>
 <h3><strong>1. Vérifier que KVM est disponible</strong></h3>
 <pre><code class="language-bash">kvm-ok
 </code></pre>
@@ -109,7 +109,7 @@ cat /sys/module/kvm_amd/parameters/nested  # Doit afficher &quot;1&quot;
   <code>INFO: /dev/kvm exists
   KVM acceleration can be used</code></li>
 </ul>
-<p><em>(Si <code>kvm-ok</code> n'est pas installé, installez-le avec <code>apt install cpu-checker</code>.)</em></p>
+<p><em>(Si <code>kvm-ok</code> n'est pas installé, l'installer avec <code>apt install cpu-checker</code>.)</em></p>
 <pre><code class="language-bash">apt update &amp;&amp; apt install -y cpu-checker
 </code></pre>
 <h3><strong>2. Vérifier que les modules KVM sont chargés</strong></h3>
@@ -119,7 +119,7 @@ cat /sys/module/kvm_amd/parameters/nested  # Doit afficher &quot;1&quot;
 <li><strong>Résultat attendu</strong> :
   <code>kvm_intel              303104  0
   kvm                   839680  1 kvm_intel</code>
-  <em>(Pour AMD, vous verrez <code>kvm_amd</code> à la place.)</em></li>
+  <em>(Pour AMD, <code>kvm_amd</code> apparaît à la place.)</em></li>
 </ul>
 <h3><strong>3. Vérifier les logs du noyau pour KVM</strong></h3>
 <pre><code class="language-bash">dmesg | grep -i kvm
@@ -129,7 +129,7 @@ cat /sys/module/kvm_amd/parameters/nested  # Doit afficher &quot;1&quot;
   <code>[    0.000000] kvm: already loaded the other module
   [    1.234567] kvm: Nested Virtualization enabled
   [    1.234568] kvm: VMX/SVM supported</code>
-  <em>(Si vous voyez <code>Nested Virtualization enabled</code>, c'est bon !)</em></li>
+  <em>(Si <code>Nested Virtualization enabled</code> apparaît, la configuration est correcte.)</em></li>
 </ul>
   <a class="back" href="aide-memoire.html">← Tous les mémos</a>
 </div></section>

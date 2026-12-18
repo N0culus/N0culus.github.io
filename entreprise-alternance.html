@@ -27,7 +27,7 @@
   <div class="wrap">
     <div class="meta">2022 – présent · Absys Informatique, Cavaillon</div>
     <h1>Alternance : Administrateur Systèmes / Réseaux &amp; Cybersécurité</h1>
-    <p>Depuis 2022, en parallèle de mes études, chez un prestataire informatique qui gère l'infrastructure de plus de 600 entreprises : PME, collectivités, santé, professions juridiques.</p>
+    <p>Depuis 2022, au sein d'un infogéreur qui gère l'infrastructure de plus de 600 organisations (PME, collectivités, santé, professions juridiques), en alternance avec mon cursus.</p>
   </div>
 </header>
 
@@ -52,15 +52,14 @@
       <div class="panel">
         <h3>Hotline et téléassistance</h3>
         <p>Je prends en charge des tickets en autonomie, avec un engagement de réponse sous 4 heures pour les clients sous contrat. Quand la panne ne se diagnostique pas à distance, j'interviens sur site.</p>
-        <p>Exemple : une panne réseau générale chez un client. En débranchant les équipements un à un, baie après baie, j'ai isolé une boucle créée par deux câbles reliés entre eux. Réseau rétabli dans le délai de 4 heures.</p>
+        <p>Exemple : panne réseau généralisée chez un client. Diagnostic par élimination, baie par baie, jusqu'à identifier une boucle de brassage. Service rétabli dans le délai contractuel de 4 heures.</p>
       </div>
       <div class="panel">
         <h3>Postes, serveurs et terrain</h3>
         <ul>
           <li>Préparation standardisée d'environ 6 postes par semaine : logiciels métiers, mises à jour, agent de supervision, installation sur site</li>
           <li>Administration Active Directory, Microsoft 365 et Exchange</li>
-          <li>Câblage : passage de câbles, sertissage RJ45 en T568B, repérage des prises à la sonde</li>
-          <li>Déploiement et gestion centralisée de bornes Wi-Fi UniFi</li>
+          <li>Interventions terrain : câblage, brassage, déploiement Wi-Fi UniFi</li>
         </ul>
       </div>
     </div>
@@ -81,19 +80,19 @@
         <span class="label">Détection</span>
         <h3>Alertes sur les connexions RDP hors horaires</h3>
         <p>Déploiement de l'agent Grafana Alloy sur les serveurs clients pour collecter les ouvertures de session RDP (journaux TerminalServices), puis tableaux de bord et alertes mail sur les connexions la nuit et le week-end.</p>
-        <p class="hurdle"><b>Difficulté</b> Extraire le nom du compte des journaux bruts : j'ai appris les expressions régulières pour y arriver.</p>
+        <p class="hurdle"><b>Difficulté</b> Extraire le nom du compte des journaux bruts : montée en compétence sur les expressions régulières pour normaliser les journaux.</p>
       </div>
       <div class="panel">
         <span class="label">Réseau</span>
         <h3>Reprise de l'infrastructure d'un client issu d'une fusion</h3>
         <p>VLANs pour séparer les réseaux des deux anciennes entités, serveur Hyper-V avec Active Directory (installé en autonomie) et RDS, partages mappés par script. Pont hertzien entre deux bâtiments, puis lien de secours Starlink transporté dans un VLAN dédié, avec bascule automatique sur le Fortigate (ping monitor).</p>
-        <p class="hurdle"><b>Difficulté</b> Les antennes refusaient de s'associer. Après un test concluant au bureau, le coupable s'est révélé être un câble défectueux.</p>
+        <p class="hurdle"><b>Difficulté</b> Les antennes refusaient de s'associer. Cause racine identifiée par un test en environnement maîtrisé : un câble défectueux.</p>
       </div>
       <div class="panel">
         <span class="label">Sauvegarde</span>
         <h3>Sauvegardes Veeam externalisées sur disques en rotation</h3>
         <p>4 VM et 2,5 To sauvegardés chaque soir sur l'un des 5 disques externes. Un script PowerShell détecte le disque branché, lance le job correspondant et relance jusqu'à 3 fois en cas d'échec.</p>
-        <p class="hurdle"><b>Difficulté</b> Les ports USB 2.0 du serveur ne reconnaissaient pas les disques, même après mise à jour de l'iDRAC avec le support Dell. Solution : passer par l'unique port USB 3.0, avec une rallonge pour le client.</p>
+        <p class="hurdle"><b>Difficulté</b> Les ports USB 2.0 du serveur ne reconnaissaient pas les disques, même après mise à jour de l'iDRAC avec le support Dell. Solution : passer par l'unique port USB 3.0, avec une adaptation matérielle sur site.</p>
       </div>
       <div class="panel">
         <span class="label">Réseau</span>
@@ -122,10 +121,10 @@
 
 <section class="sub">
   <div class="wrap">
-    <h2>Ce que ça m'apporte</h2>
+    <h2>Retour d'expérience</h2>
     <div class="panel full">
       <!-- Brouillon tiré de ton mémoire : à reformuler avec tes mots -->
-      <p>La politique de filtrage Fortigate a été ma première mission directement liée à la cybersécurité. Elle m'a appris qu'une règle se juge aussi en production : le jour de l'activation, le client n'entendait plus rien au téléphone. Si c'était à refaire, j'impliquerais davantage les utilisateurs dans les tests avant de généraliser.</p>
+      <p>La politique de filtrage Fortigate a été ma première mission de sécurité. Elle m'a appris qu'un changement de sécurité se pilote comme un projet : inventaire des flux, tests avec les utilisateurs, déploiement progressif et plan de retour arrière. C'est la démarche que je retiens.</p>
     </div>
     <a class="back" href="index.html#parcours" style="margin-top:2rem">← Retour au parcours</a>
   </div>

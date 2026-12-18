@@ -27,7 +27,7 @@
   <div class="wrap">
     <div class="meta">2022 – present · Absys Informatique, Cavaillon</div>
     <h1>Work-study: Systems / Network &amp; Cybersecurity Administrator</h1>
-    <p>Since 2022, alongside my studies, at an IT services provider that manages the infrastructure of more than 600 businesses: SMEs, local authorities, healthcare and legal practices. In France, this “alternance” contract means splitting my time between school and the company.</p>
+    <p>Since 2022, at a managed IT services provider that runs the infrastructure of more than 600 organizations (SMEs, local authorities, healthcare, legal practices), on a work-study basis alongside my degree. In France, this “alternance” contract means splitting my time between school and the company.</p>
   </div>
 </header>
 
@@ -52,15 +52,14 @@
       <div class="panel">
         <h3>Hotline and remote support</h3>
         <p>I handle tickets on my own, with a 4-hour response commitment for clients under contract. When a fault cannot be diagnosed remotely, I go on site.</p>
-        <p>Example: a client's entire network went down. By unplugging equipment one by one, rack after rack, I isolated a loop created by two cables plugged into each other. The network was back within the 4-hour window.</p>
+        <p>Example: a network-wide outage at a client. Diagnosis by elimination, rack by rack, down to a patching loop. Service restored within the 4-hour contractual window.</p>
       </div>
       <div class="panel">
         <h3>Workstations, servers and field work</h3>
         <ul>
           <li>Standardized setup of about 6 workstations a week: business software, updates, monitoring agent, on-site installation</li>
           <li>Active Directory, Microsoft 365 and Exchange administration</li>
-          <li>Cabling: running cables, crimping RJ45 to T568B, tracing outlets with a tone probe</li>
-          <li>Deployment and central management of UniFi Wi-Fi access points</li>
+          <li>Field work: cabling, patching, UniFi Wi-Fi deployment</li>
         </ul>
       </div>
     </div>
@@ -81,19 +80,19 @@
         <span class="label">Detection</span>
         <h3>Alerts on out-of-hours RDP logins</h3>
         <p>I deployed the Grafana Alloy agent on client servers to collect RDP logon events (TerminalServices logs), then built dashboards and email alerts for logins at night and on weekends.</p>
-        <p class="hurdle"><b>Challenge</b> Extracting the account name from raw logs: I learned regular expressions to do it.</p>
+        <p class="hurdle"><b>Challenge</b> Extracting the account name from raw logs: upskilled on regular expressions to normalize the logs.</p>
       </div>
       <div class="panel">
         <span class="label">Network</span>
         <h3>Taking over the infrastructure of a client formed by a merger</h3>
         <p>VLANs to separate the networks of the two former companies, a Hyper-V server with Active Directory (installed on my own) and RDS, shares mapped by script. A point-to-point wireless link between two buildings, then a Starlink backup link carried in a dedicated VLAN, with automatic failover on the Fortigate (ping monitor).</p>
-        <p class="hurdle"><b>Challenge</b> The antennas refused to pair. After a successful test at the office, the culprit turned out to be a faulty cable.</p>
+        <p class="hurdle"><b>Challenge</b> The antennas refused to pair. Root cause identified through a test in a controlled environment: a faulty cable.</p>
       </div>
       <div class="panel">
         <span class="label">Backup</span>
         <h3>Off-site Veeam backups on rotating disks</h3>
         <p>4 VMs and 2.5 TB backed up every night to one of 5 external disks. A PowerShell script detects which disk is plugged in, starts the matching job and retries up to 3 times on failure.</p>
-        <p class="hurdle"><b>Challenge</b> The server's USB 2.0 ports did not recognize the disks, even after updating the iDRAC with Dell support. Solution: use the only USB 3.0 port, with an extension cable for the client.</p>
+        <p class="hurdle"><b>Challenge</b> The server's USB 2.0 ports did not recognize the disks, even after updating the iDRAC with Dell support. Solution: use the only USB 3.0 port, with a hardware adaptation on site.</p>
       </div>
       <div class="panel">
         <span class="label">Network</span>
@@ -122,9 +121,9 @@
 
 <section class="sub">
   <div class="wrap">
-    <h2>What I take from it</h2>
+    <h2>Lessons learned</h2>
     <div class="panel full">
-      <p>The Fortigate filtering policy was my first assignment directly tied to cybersecurity. It taught me that a rule is also judged in production: on the day it went live, the client could not hear anything on the phone. If I did it again, I would involve users more in testing before rolling it out everywhere.</p>
+      <p>The Fortigate filtering policy was my first security assignment. It taught me that a security change must be run like a project: flow inventory, testing with users, gradual rollout and a rollback plan. That is the approach I take away from it.</p>
     </div>
     <a class="back" href="index.html#parcours" style="margin-top:2rem">← Back to background</a>
   </div>
