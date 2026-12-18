@@ -4,3 +4,4 @@ Allow: /
 Disallow: /docs/CV_
 
 Sitemap: https://n0culus.github.io/sitemap.xml
+Sitemap: https://n0culus.github.io/sitemap.txt

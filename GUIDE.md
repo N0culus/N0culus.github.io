@@ -101,6 +101,8 @@ python3 -m http.server 8000
 
 - Le site est **indexable** : plus de `noindex` (sauf la page 404). `robots.txt` autorise tout, sauf les CV (`/docs/CV_…`, pour ne pas exposer mes coordonnées dans Google).
 - `sitemap.xml` liste toutes les pages. **Quand j'ajoute une page**, j'ajoute un bloc `<url>` dans `sitemap.xml` et une balise `<link rel="canonical" href="https://n0culus.github.io/ma-page.html">` dans son `<head>`.
+  - Dans chaque bloc `<url>`, l'ordre est imposé : `<loc>`, puis `<lastmod>`, puis les `<xhtml:link>` **en dernier** (sinon Google refuse le sitemap : « Impossible de lire le sitemap »). Vérification : `xmllint --noout sitemap.xml`.
+  - Ajouter aussi l'adresse de la page, seule sur une ligne, dans `sitemap.txt` (sitemap de secours).
 - Chaque titre de page contient « Léo Gauthier » : je garde ce principe pour les nouvelles pages.
 - L'accueil (FR et EN) contient un bloc `application/ld+json` qui décrit qui je suis à Google (nom, poste, liens LinkedIn/GitHub/HTB). À mettre à jour si je change de poste.
 - Suivi : Google Search Console (positions, pages indexées, erreurs).
